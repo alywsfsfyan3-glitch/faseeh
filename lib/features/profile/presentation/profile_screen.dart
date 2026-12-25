@@ -104,7 +104,7 @@ class ProfileScreen extends StatelessWidget {
                 borderRadius: BorderRadius.circular(20),
               ),
               child: const Text(
-                'تطبيق فصيح • من تطوير سفيان',
+                'تطبيق فصيح • تطوير سفيان اليوسف',
                 style: TextStyle(fontSize: 13, fontWeight: FontWeight.bold, color: AppColors.primary),
               ),
             ),
