@@ -29,6 +29,7 @@ jobs:
         run: |
           if [ ! -d "android" ]; then
             flutter create --org com.faseeh.app --project-name faseeh --platforms=android .
+            rm -f test/widget_test.dart
           fi
 
       - name: تثبيت المكتبات
