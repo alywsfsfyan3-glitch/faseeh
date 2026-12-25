@@ -99,7 +99,7 @@ class HomeScreen extends StatelessWidget {
             const SizedBox(height: 16),
             const Row(
               children: [
-                Expanded(child: StatCard(icon: Icons.bolt_rounded, value: '240 XP', label: 'النقاط', color: AppColors.accent)),
+                Expanded(child: StatCard(icon: Icons.bolt_rounded, value: '240 XP', label: 'النقاط', color: AppColors.accent, valueDirection: TextDirection.ltr)),
                 SizedBox(width: 10),
                 Expanded(child: StatCard(icon: Icons.local_fire_department_rounded, value: '5 أيام', label: 'السلسلة', color: AppColors.warning)),
                 SizedBox(width: 10),
@@ -126,7 +126,7 @@ class HomeScreen extends StatelessWidget {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             Text('التحدي اليومي', style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold, color: AppColors.primary)),
-                            Text('أجب عن 5 أسئلة إعراب واحصل على +50 XP', style: TextStyle(fontSize: 13, color: AppColors.textSecondary)),
+                            Text('أجب عن 5 أسئلة إعراب واربح 50 نقطة', style: TextStyle(fontSize: 13, color: AppColors.textSecondary)),
                           ],
                         ),
                       ),

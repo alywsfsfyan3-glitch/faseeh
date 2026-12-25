@@ -6,6 +6,7 @@ class StatCard extends StatelessWidget {
   final String value;
   final String label;
   final Color color;
+  final TextDirection? valueDirection;
 
   const StatCard({
     super.key,
@@ -13,6 +14,7 @@ class StatCard extends StatelessWidget {
     required this.value,
     required this.label,
     required this.color,
+    this.valueDirection,
   });
 
   @override
@@ -26,6 +28,7 @@ class StatCard extends StatelessWidget {
             const SizedBox(height: 6),
             Text(
               value,
+              textDirection: valueDirection,
               style: const TextStyle(
                 fontSize: 15,
                 fontWeight: FontWeight.bold,
