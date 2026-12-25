@@ -1,0 +1,48 @@
+name: Build Faseeh APK
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: سحب كود المشروع
+        uses: actions/checkout@v4
+
+      - name: تثبيت Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: تثبيت Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: 'stable'
+          cache: true
+
+      - name: توليد ملفات Android إن لم تكن موجودة
+        run: |
+          if [ ! -d "android" ]; then
+            flutter create --org com.faseeh.app --project-name faseeh --platforms=android .
+          fi
+
+      - name: تثبيت المكتبات
+        run: flutter pub get
+
+      - name: فحص جودة الكود
+        run: flutter analyze --no-fatal-infos
+
+      - name: بناء ملف APK للتجربة
+        run: flutter build apk --release
+
+      - name: رفع ملف APK للتحميل
+        uses: actions/upload-artifact@v4
+        with:
+          name: faseeh-release-apk
+          path: build/app/outputs/flutter-apk/app-release.apk
+          retention-days: 14
