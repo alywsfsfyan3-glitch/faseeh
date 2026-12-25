@@ -1,3 +1,5 @@
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../../core/progress/progress_provider.dart';
 import 'package:flutter/material.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/utils/arabic_normalizer.dart';
@@ -5,14 +7,14 @@ import '../data/irab_data.dart';
 import '../data/irab_repository.dart';
 import '../domain/irab_models.dart';
 
-class IrabScreen extends StatefulWidget {
+class IrabScreen extends ConsumerStatefulWidget {
   const IrabScreen({super.key});
 
   @override
-  State<IrabScreen> createState() => _IrabScreenState();
+  ConsumerState<IrabScreen> createState() => _IrabScreenState();
 }
 
-class _IrabScreenState extends State<IrabScreen> {
+class _IrabScreenState extends ConsumerState<IrabScreen> {
   List<IrabQuestion> _allQuestions = kIrabQuestions;
   IrabDifficulty? _filter;
   int _index = 0;
@@ -60,7 +62,7 @@ class _IrabScreenState extends State<IrabScreen> {
       _answered = true;
       _isCorrect = ok;
       if (ok) {
-        _xp += _current.xpReward;
+        _xp += _current.xpReward; ref.read(progressProvider.notifier).recordCorrectIrab(_current.id, _current.xpReward);
         _solved++;
       }
     });
@@ -74,7 +76,7 @@ class _IrabScreenState extends State<IrabScreen> {
       _answered = true;
       _isCorrect = ok;
       if (ok) {
-        _xp += _current.xpReward;
+        _xp += _current.xpReward; ref.read(progressProvider.notifier).recordCorrectIrab(_current.id, _current.xpReward);
         _solved++;
       }
     });

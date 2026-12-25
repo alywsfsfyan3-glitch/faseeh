@@ -1,13 +1,16 @@
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../../core/progress/progress_provider.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import '../../../core/theme/app_colors.dart';
 import 'home_widgets.dart';
 
-class HomeScreen extends StatelessWidget {
+class HomeScreen extends ConsumerWidget {
   const HomeScreen({super.key});
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
+    final progress = ref.watch(progressProvider);
     return Scaffold(
       appBar: AppBar(
         title: const Text('فصيح'),
@@ -77,7 +80,7 @@ class HomeScreen extends StatelessWidget {
                   ClipRRect(
                     borderRadius: BorderRadius.circular(10),
                     child: const LinearProgressIndicator(
-                      value: 0.35,
+                      value: progress.progressPercent,
                       minHeight: 8,
                       backgroundColor: Colors.white24,
                       valueColor: AlwaysStoppedAnimation<Color>(AppColors.accent),
@@ -99,11 +102,11 @@ class HomeScreen extends StatelessWidget {
             const SizedBox(height: 16),
             const Row(
               children: [
-                Expanded(child: StatCard(icon: Icons.bolt_rounded, value: '240 XP', label: 'النقاط', color: AppColors.accent, valueDirection: TextDirection.ltr)),
+                Expanded(child: StatCard(icon: Icons.bolt_rounded, value: '${progress.xp} XP', label: 'النقاط', color: AppColors.accent, valueDirection: TextDirection.ltr)),
                 SizedBox(width: 10),
-                Expanded(child: StatCard(icon: Icons.local_fire_department_rounded, value: '5 أيام', label: 'السلسلة', color: AppColors.warning)),
+                Expanded(child: StatCard(icon: Icons.local_fire_department_rounded, value: '${progress.streakDays} أيام', label: 'السلسلة', color: AppColors.warning)),
                 SizedBox(width: 10),
-                Expanded(child: StatCard(icon: Icons.emoji_events_rounded, value: '3', label: 'الإنجازات', color: AppColors.success)),
+                Expanded(child: StatCard(icon: Icons.emoji_events_rounded, value: '${progress.badgesCount}', label: 'الإنجازات', color: AppColors.success)),
               ],
             ),
             const SizedBox(height: 16),

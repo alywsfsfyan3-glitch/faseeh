@@ -1,16 +1,18 @@
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../../core/progress/progress_provider.dart';
 import 'package:flutter/material.dart';
 import '../../../core/theme/app_colors.dart';
 import '../domain/irab_guide_models.dart';
 
-class IrabTopicDetailScreen extends StatefulWidget {
+class IrabTopicDetailScreen extends ConsumerStatefulWidget {
   final IrabTopic topic;
   const IrabTopicDetailScreen({super.key, required this.topic});
 
   @override
-  State<IrabTopicDetailScreen> createState() => _IrabTopicDetailScreenState();
+  ConsumerState<IrabTopicDetailScreen> createState() => _IrabTopicDetailScreenState();
 }
 
-class _IrabTopicDetailScreenState extends State<IrabTopicDetailScreen> {
+class _IrabTopicDetailScreenState extends ConsumerState<IrabTopicDetailScreen> {
   int _qIndex = 0;
   int _score = 0;
   int? _selected;
@@ -27,7 +29,7 @@ class _IrabTopicDetailScreenState extends State<IrabTopicDetailScreen> {
 
   void _next() {
     if (_qIndex + 1 >= widget.topic.quiz.length) {
-      setState(() => _finished = true);
+      setState(() => _finished = true); if (_score >= (widget.topic.quizzes.length * 0.6).ceil()) { ref.read(progressProvider.notifier).markTopicMastered(widget.topic.id, 40); }
     } else {
       setState(() {
         _qIndex++;

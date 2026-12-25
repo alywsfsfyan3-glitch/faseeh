@@ -1,16 +1,18 @@
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../../core/progress/progress_provider.dart';
 import 'package:flutter/material.dart';
 import '../../../core/theme/app_colors.dart';
 import '../domain/lesson_bank_models.dart';
 
-class LessonBankDetailScreen extends StatefulWidget {
+class LessonBankDetailScreen extends ConsumerStatefulWidget {
   final BankLesson lesson;
   const LessonBankDetailScreen({super.key, required this.lesson});
 
   @override
-  State<LessonBankDetailScreen> createState() => _LessonBankDetailScreenState();
+  ConsumerState<LessonBankDetailScreen> createState() => _LessonBankDetailScreenState();
 }
 
-class _LessonBankDetailScreenState extends State<LessonBankDetailScreen> {
+class _LessonBankDetailScreenState extends ConsumerState<LessonBankDetailScreen> {
   int _qIndex = 0;
   int _score = 0;
   int? _selected;
@@ -27,7 +29,7 @@ class _LessonBankDetailScreenState extends State<LessonBankDetailScreen> {
 
   void _next() => setState(() {
         if (_qIndex + 1 >= widget.lesson.quizzes.length) {
-          _finished = true;
+          _finished = true; if (_score >= (widget.lesson.quizzes.length * 0.6).ceil()) { ref.read(progressProvider.notifier).markLessonCompleted(widget.lesson.id, widget.lesson.xpReward); }
         } else {
           _qIndex++;
           _selected = null;
