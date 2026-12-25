@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/utils/arabic_normalizer.dart';
 import '../data/irab_data.dart';
+import '../data/irab_repository.dart';
 import '../domain/irab_models.dart';
 
 class IrabScreen extends StatefulWidget {
@@ -12,6 +13,7 @@ class IrabScreen extends StatefulWidget {
 }
 
 class _IrabScreenState extends State<IrabScreen> {
+  List<IrabQuestion> _allQuestions = kIrabQuestions;
   IrabDifficulty? _filter;
   int _index = 0;
   int _xp = 0;
@@ -21,9 +23,17 @@ class _IrabScreenState extends State<IrabScreen> {
   String? _selectedOption;
   final TextEditingController _controller = TextEditingController();
 
+  @override
+  void initState() {
+    super.initState();
+    IrabRepository.loadBank(shuffle: true).then((items) {
+      if (mounted) setState(() { _allQuestions = items; _index = 0; });
+    });
+  }
+
   List<IrabQuestion> get _questions => _filter == null
-      ? kIrabQuestions
-      : kIrabQuestions.where((q) => q.difficulty == _filter).toList();
+      ? _allQuestions
+      : _allQuestions.where((q) => q.difficulty == _filter).toList();
 
   IrabQuestion get _current => _questions[_index % _questions.length];
 
