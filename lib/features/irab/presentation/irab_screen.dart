@@ -160,7 +160,7 @@ class _IrabScreenState extends State<IrabScreen> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            _badge('${q.difficulty.label} • +${q.xpReward} XP', AppColors.primaryLight, AppColors.accent),
+            _badge('${q.difficulty.label} • ${q.xpReward}+ نقطة', AppColors.primaryLight, AppColors.accent),
             const SizedBox(height: 14),
             Text(q.sentence,
                 style: const TextStyle(color: Colors.white, fontSize: 24, fontWeight: FontWeight.bold, height: 1.6)),
