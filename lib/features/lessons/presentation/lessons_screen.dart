@@ -35,7 +35,7 @@ class LessonsScreen extends StatelessWidget {
                           style: TextStyle(
                             fontSize: 16,
                             fontWeight: FontWeight.bold,
-                            color: level.isUnlocked ? AppColors.primary
+                            color: level.isUnlocked ? AppColors.primary : AppColors.textSecondary,
                           ),
                         ),
                       ),
