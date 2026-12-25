@@ -79,7 +79,7 @@ class HomeScreen extends ConsumerWidget {
                   const SizedBox(height: 12),
                   ClipRRect(
                     borderRadius: BorderRadius.circular(10),
-                    child: const LinearProgressIndicator(
+                    child: LinearProgressIndicator(
                       value: progress.progressPercent,
                       minHeight: 8,
                       backgroundColor: Colors.white24,
@@ -100,7 +100,7 @@ class HomeScreen extends ConsumerWidget {
               ),
             ),
             const SizedBox(height: 16),
-            const Row(
+            Row(
               children: [
                 Expanded(child: StatCard(icon: Icons.bolt_rounded, value: '${progress.xp} XP', label: 'النقاط', color: AppColors.accent, valueDirection: TextDirection.ltr)),
                 SizedBox(width: 10),
@@ -124,7 +124,7 @@ class HomeScreen extends ConsumerWidget {
                         child: const Icon(Icons.track_changes_rounded, color: AppColors.primary, size: 28),
                       ),
                       const SizedBox(width: 14),
-                      const Expanded(
+                      Expanded(
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [

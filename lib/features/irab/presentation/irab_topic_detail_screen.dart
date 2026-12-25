@@ -29,7 +29,7 @@ class _IrabTopicDetailScreenState extends ConsumerState<IrabTopicDetailScreen> {
 
   void _next() {
     if (_qIndex + 1 >= widget.topic.quiz.length) {
-      setState(() => _finished = true); if (_score >= (widget.topic.quizzes.length * 0.6).ceil()) { ref.read(progressProvider.notifier).markTopicMastered(widget.topic.id, 40); }
+      setState(() => _finished = true); if (_score >= (widget.topic.quiz.length * 0.6).ceil()) { ref.read(progressProvider.notifier).markTopicMastered(widget.topic.id, 40); }
     } else {
       setState(() {
         _qIndex++;
