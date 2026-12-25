@@ -1,0 +1,3642 @@
+[
+  {
+    "id": "irab_e01",
+    "sentence": "العِلْمُ نُورٌ.",
+    "targetWord": "العِلْمُ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة",
+      "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فاعل مرفوع وعلامة رفعه الضمة الظاهرة"
+    ],
+    "correctAnswer": "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الجملة الاسمية (المبتدأ)",
+    "explanation": "الاسم الذي تبدأ به الجملة الاسمية ويُخبَر عنه يُعرب مبتدأً مرفوعاً.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e02",
+    "sentence": "العِلْمُ نُورٌ.",
+    "targetWord": "نُورٌ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة",
+      "نعت مرفوع وعلامة رفعه الضمة الظاهرة"
+    ],
+    "correctAnswer": "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الجملة الاسمية (الخبر)",
+    "explanation": "اللفظ الذي يتمم معنى المبتدأ ويخبر عنه يُعرب خبراً مرفوعاً.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e03",
+    "sentence": "قَرَأَ الطَّالِبُ الكِتَابَ.",
+    "targetWord": "الطَّالِبُ",
+    "difficulty": "easy",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [
+      "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فاعل مرفوع وعلامة رفعه الضمة",
+      "فاعل مرفوع بالضمة",
+      "فاعل مرفوع",
+      "فاعل"
+    ],
+    "ruleTitle": "الفاعل",
+    "explanation": "من قام بالفعل (القراءة) هو الطالب، لذلك يُعرب فاعلاً مرفوعاً بالضمة.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e04",
+    "sentence": "قَرَأَ الطَّالِبُ الكِتَابَ.",
+    "targetWord": "الكِتَابَ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+      "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مضاف إليه مجرور وعلامة جره الكسرة الظاهرة"
+    ],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المفعول به",
+    "explanation": "وقع فعل القراءة على الكتاب، فهو مفعول به منصوب بالفتحة الظاهرة.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e05",
+    "sentence": "الشَّمْسُ مُشْرِقَةٌ.",
+    "targetWord": "مُشْرِقَةٌ",
+    "difficulty": "easy",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [
+      "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+      "خبر مرفوع وعلامة رفعه الضمة",
+      "خبر مرفوع بالضمة",
+      "خبر مرفوع",
+      "خبر"
+    ],
+    "ruleTitle": "الخبر المفرد",
+    "explanation": "أخبرت كلمة (مشرقة) عن المبتدأ (الشمس) وأتمّت المعنى، فهي خبر مرفوع.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e06",
+    "sentence": "كَتَبَ أَحْمَدُ دَرْسَهُ.",
+    "targetWord": "كَتَبَ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فعل ماضٍ مبني على الفتح",
+      "فعل مضارع مرفوع بالضمة",
+      "فعل أمر مبني على السكون"
+    ],
+    "correctAnswer": "فعل ماضٍ مبني على الفتح",
+    "acceptedAnswers": [],
+    "ruleTitle": "الفعل الماضي",
+    "explanation": "يدل (كتب) على حدث وقع في الزمن الماضي، وهو مبني على الفتح.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e07",
+    "sentence": "جَلَسَ الضَّيْفُ فِي المَجْلِسِ.",
+    "targetWord": "فِي",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "حرف جر مبني على السكون لا محل له من الإعراب",
+      "حرف عطف مبني على السكون",
+      "ظرف مكان منصوب بالفتحة"
+    ],
+    "correctAnswer": "حرف جر مبني على السكون لا محل له من الإعراب",
+    "acceptedAnswers": [],
+    "ruleTitle": "حروف الجر",
+    "explanation": "(في) من حروف الجر التي تجر الاسم بعدها، وحروف الجر مبنية لا محل لها من الإعراب.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e08",
+    "sentence": "جَلَسَ الضَّيْفُ فِي المَجْلِسِ.",
+    "targetWord": "المَجْلِسِ",
+    "difficulty": "easy",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "اسم مجرور وعلامة جره الكسرة الظاهرة",
+    "acceptedAnswers": [
+      "اسم مجرور وعلامة جره الكسرة الظاهرة",
+      "اسم مجرور وعلامة جره الكسرة",
+      "اسم مجرور بالكسرة",
+      "اسم مجرور"
+    ],
+    "ruleTitle": "الاسم المجرور",
+    "explanation": "سبق الاسم (المجلس) بحرف الجر (في)، فجُرَّ وعلامة جره الكسرة الظاهرة.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e09",
+    "sentence": "يَلْعَبُ الطِّفْلُ فِي الحَدِيقَةِ.",
+    "targetWord": "يَلْعَبُ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فعل ماضٍ مبني على الفتح",
+      "فعل أمر مبني على السكون"
+    ],
+    "correctAnswer": "فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الفعل المضارع المرفوع",
+    "explanation": "لم يسبقه ناصب ولا جازم، فيُرفع بالضمة الظاهرة.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e10",
+    "sentence": "اِحْفَظْ لِسَانَكَ.",
+    "targetWord": "اِحْفَظْ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فعل أمر مبني على السكون",
+      "فعل مضارع مجزوم بالسكون",
+      "فعل ماضٍ مبني على الفتح"
+    ],
+    "correctAnswer": "فعل أمر مبني على السكون",
+    "acceptedAnswers": [],
+    "ruleTitle": "فعل الأمر",
+    "explanation": "يدل على طلب فعلٍ في المستقبل، وهو صحيح الآخر مبني على السكون.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e11",
+    "sentence": "البَيْتُ نَظِيفٌ.",
+    "targetWord": "البَيْتُ",
+    "difficulty": "easy",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [
+      "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مبتدأ مرفوع وعلامة رفعه الضمة",
+      "مبتدأ مرفوع بالضمة",
+      "مبتدأ مرفوع",
+      "مبتدأ"
+    ],
+    "ruleTitle": "المبتدأ",
+    "explanation": "بدأنا الجملة باسم معرفة (البيت)، فهو مبتدأ مرفوع وعلامة رفعه الضمة.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e12",
+    "sentence": "فَتَحَ المُعَلِّمُ النَّافِذَةَ.",
+    "targetWord": "النَّافِذَةَ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+      "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+      "خبر مرفوع وعلامة رفعه الضمة الظاهرة"
+    ],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المفعول به",
+    "explanation": "وقع فعل الفتح على النافذة، فتُعرب مفعولاً به منصوباً بالفتحة.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e13",
+    "sentence": "نَزَلَ المَطَرُ غَزِيراً.",
+    "targetWord": "المَطَرُ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مبتدأ مرفوع وعلامة رفعه الضمة",
+      "مفعول به منصوب بالفتحة"
+    ],
+    "correctAnswer": "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الفاعل",
+    "explanation": "المطر هو الذي قام بفعل النزول، فهو فاعل مرفوع بالضمة.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e14",
+    "sentence": "أَكَلَتِ البِنْتُ التُّفَّاحَةَ.",
+    "targetWord": "التُّفَّاحَةَ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+      "فاعل مرفوع وعلامة رفعه الضمة",
+      "اسم مجرور وعلامة جره الكسرة"
+    ],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المفعول به",
+    "explanation": "وقع فعل الأكل على التفاحة فهي مفعول به منصوب.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e15",
+    "sentence": "البَحْرُ هَادِئٌ.",
+    "targetWord": "هَادِئٌ",
+    "difficulty": "easy",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [
+      "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+      "خبر مرفوع بالضمة",
+      "خبر مرفوع",
+      "خبر"
+    ],
+    "ruleTitle": "الخبر",
+    "explanation": "أتمت كلمة (هادئ) معنى المبتدأ (البحر) فهي خبر مرفوع.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e16",
+    "sentence": "شَرِبَ المَرِيضُ الدَّوَاءَ.",
+    "targetWord": "شَرِبَ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فعل ماضٍ مبني على الفتح",
+      "فعل مضارع مرفوع بالضمة",
+      "فعل أمر مبني على السكون"
+    ],
+    "correctAnswer": "فعل ماضٍ مبني على الفتح",
+    "acceptedAnswers": [],
+    "ruleTitle": "الفعل الماضي",
+    "explanation": "يدل على حدث وقع وانتهى في الماضي.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e17",
+    "sentence": "يَسْكُنُ سَعِيدٌ قُرْبَ المَسْجِدِ.",
+    "targetWord": "سَعِيدٌ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+      "خبر مرفوع وعلامة رفعه الضمة",
+      "مفعول به منصوب بالفتحة"
+    ],
+    "correctAnswer": "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الفاعل",
+    "explanation": "سعيد من يقوم بفعل السكن فهو فاعل مرفوع.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e18",
+    "sentence": "الصَّدَاقَةُ كَنْزٌ.",
+    "targetWord": "الصَّدَاقَةُ",
+    "difficulty": "easy",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [
+      "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مبتدأ مرفوع بالضمة",
+      "مبتدأ مرفوع",
+      "مبتدأ"
+    ],
+    "ruleTitle": "المبتدأ",
+    "explanation": "اسم بدأت به الجملة الاسمية، فهو مبتدأ مرفوع.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e19",
+    "sentence": "خَرَجَ العَامِلُ مِنَ المَصْنَعِ.",
+    "targetWord": "المَصْنَعِ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "اسم مجرور وعلامة جره الكسرة الظاهرة",
+      "مفعول به منصوب بالفتحة",
+      "فاعل مرفوع بالضمة"
+    ],
+    "correctAnswer": "اسم مجرور وعلامة جره الكسرة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الاسم المجرور",
+    "explanation": "سبق الاسم بحرف الجر (من) فجُر بالكسرة.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e20",
+    "sentence": "سَافَرَ الوَالِدُ إِلَى مَكَّةَ.",
+    "targetWord": "إِلَى",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "حرف جر مبني على السكون لا محل له من الإعراب",
+      "حرف نصب مبني على السكون",
+      "ظرف مكان منصوب"
+    ],
+    "correctAnswer": "حرف جر مبني على السكون لا محل له من الإعراب",
+    "acceptedAnswers": [],
+    "ruleTitle": "حروف الجر",
+    "explanation": "(إلى) حرف جر مبني لا محل له من الإعراب.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e21",
+    "sentence": "رَسَمَ الفَنَّانُ لَوْحَةً.",
+    "targetWord": "لَوْحَةً",
+    "difficulty": "easy",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [
+      "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+      "مفعول به منصوب بالفتحة",
+      "مفعول به منصوب",
+      "مفعول به"
+    ],
+    "ruleTitle": "المفعول به",
+    "explanation": "وقع فعل الرسم على اللوحة فهي مفعول به منصوب بالفتحة.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e22",
+    "sentence": "تُشْرِقُ الشَّمْسُ صَبَاحاً.",
+    "targetWord": "تُشْرِقُ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فعل ماضٍ مبني على الفتح",
+      "فعل أمر مبني على السكون"
+    ],
+    "correctAnswer": "فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الفعل المضارع",
+    "explanation": "فعل مضارع مبدوء بالتاء لم يسبقه ناصب ولا جازم.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e23",
+    "sentence": "اِسْمَعْ نَصِيحَةَ أُمِّكَ.",
+    "targetWord": "اِسْمَعْ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فعل أمر مبني على السكون",
+      "فعل مضارع مجزوم بالسكون",
+      "فعل ماضٍ مبني على الفتح"
+    ],
+    "correctAnswer": "فعل أمر مبني على السكون",
+    "acceptedAnswers": [],
+    "ruleTitle": "فعل الأمر",
+    "explanation": "فعل أمر صحيح الآخر مبني على السكون.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e24",
+    "sentence": "الكِتَابُ عَلَى الطَّاوِلَةِ.",
+    "targetWord": "الطَّاوِلَةِ",
+    "difficulty": "easy",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "اسم مجرور وعلامة جره الكسرة الظاهرة",
+    "acceptedAnswers": [
+      "اسم مجرور وعلامة جره الكسرة الظاهرة",
+      "اسم مجرور بالكسرة",
+      "اسم مجرور",
+      "مجرور"
+    ],
+    "ruleTitle": "الاسم المجرور",
+    "explanation": "وقع الاسم بعد حرف الجر (على) فجُرَّ بالكسرة.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e25",
+    "sentence": "حَمَلَ الجُنْدِيُّ رَايَةً.",
+    "targetWord": "الجُنْدِيُّ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مبتدأ مرفوع بالضمة",
+      "مفعول به منصوب بالفتحة"
+    ],
+    "correctAnswer": "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الفاعل",
+    "explanation": "الجندي من قام بفعل الحمل فهو فاعل مرفوع.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e26",
+    "sentence": "الهَوَاءُ عَلِيلٌ.",
+    "targetWord": "عَلِيلٌ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مبتدأ مرفوع بالضمة",
+      "نعت مرفوع بالضمة"
+    ],
+    "correctAnswer": "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الخبر",
+    "explanation": "كلمة (عليل) تخبر عن حالة الهواء وتتمم المعنى.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e27",
+    "sentence": "زَرَعَ الفَلَّاحُ الأَرْضَ.",
+    "targetWord": "الأَرْضَ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+      "فاعل مرفوع بالضمة",
+      "ظرف مكان منصوب بالفتحة"
+    ],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المفعول به",
+    "explanation": "الأرض هي ما وقع عليه فعل الزرع.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e28",
+    "sentence": "نَامَ الطِّفْلُ مُبَكِّراً.",
+    "targetWord": "الطِّفْلُ",
+    "difficulty": "easy",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [
+      "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فاعل مرفوع بالضمة",
+      "فاعل مرفوع",
+      "فاعل"
+    ],
+    "ruleTitle": "الفاعل",
+    "explanation": "الطفل من قام بفعل النوم فهو فاعل مرفوع بالضمة.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e29",
+    "sentence": "الحَدِيقَةُ جَمِيلَةٌ.",
+    "targetWord": "الحَدِيقَةُ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة",
+      "خبر مرفوع بالضمة",
+      "فاعل مرفوع بالضمة"
+    ],
+    "correctAnswer": "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المبتدأ",
+    "explanation": "الاسم في أول الجملة الاسمية يُعرب مبتدأً مرفوعاً.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e30",
+    "sentence": "فَازَ الفَرِيقُ بِالكَأْسِ.",
+    "targetWord": "بِالكَأْسِ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "الباء حرف جر والكأس اسم مجرور بالكسرة",
+      "مفعول به منصوب بالفتحة",
+      "فاعل مرفوع بالضمة"
+    ],
+    "correctAnswer": "الباء حرف جر والكأس اسم مجرور بالكسرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الجر والمجرور",
+    "explanation": "الباء المتصلة بالاسم حرف جر، والكأس اسم مجرور وعلامة جره الكسرة.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e31",
+    "sentence": "يَكْتُبُ الوَلَدُ بِالقَلَمِ.",
+    "targetWord": "يَكْتُبُ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فعل ماضٍ مبني على الفتح",
+      "فعل أمر مبني على السكون"
+    ],
+    "correctAnswer": "فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الفعل المضارع",
+    "explanation": "فعل مضارع مرفوع لتجرده من النواصب والجوازم.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e32",
+    "sentence": "نَظَّفَتِ الأُمُّ المَنْزِلَ.",
+    "targetWord": "المَنْزِلَ",
+    "difficulty": "easy",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [
+      "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+      "مفعول به منصوب بالفتحة",
+      "مفعول به منصوب",
+      "مفعول به"
+    ],
+    "ruleTitle": "المفعول به",
+    "explanation": "المنزل هو ما وقع عليه التنظيف، فهو مفعول به منصوب.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e33",
+    "sentence": "النَّظَافَةُ وَاجِبَةٌ.",
+    "targetWord": "وَاجِبَةٌ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مبتدأ مرفوع بالضمة",
+      "مفعول به منصوب بالفتحة"
+    ],
+    "correctAnswer": "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الخبر",
+    "explanation": "تخبر عن المبتدأ (النظافة) فهي خبر مرفوع.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e34",
+    "sentence": "اِفْتَحْ الكِتَابَ.",
+    "targetWord": "اِفْتَحْ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فعل أمر مبني على السكون",
+      "فعل ماضٍ مبني على الفتح",
+      "فعل مضارع مرفوع بالضمة"
+    ],
+    "correctAnswer": "فعل أمر مبني على السكون",
+    "acceptedAnswers": [],
+    "ruleTitle": "فعل الأمر",
+    "explanation": "طلب الفتح في المستقبل، صحيح الآخر فيُبنى على السكون.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e35",
+    "sentence": "قَدِمَ الضُّيُوفُ.",
+    "targetWord": "قَدِمَ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فعل ماضٍ مبني على الفتح",
+      "فعل مضارع مرفوع بالضمة",
+      "فعل أمر مبني على السكون"
+    ],
+    "correctAnswer": "فعل ماضٍ مبني على الفتح",
+    "acceptedAnswers": [],
+    "ruleTitle": "الفعل الماضي",
+    "explanation": "حدث القدوم وقع وانتهى في الزمن الماضي.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e36",
+    "sentence": "الصَّدْرُ وَاسِعٌ.",
+    "targetWord": "الصَّدْرُ",
+    "difficulty": "easy",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [
+      "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مبتدأ مرفوع بالضمة",
+      "مبتدأ مرفوع",
+      "مبتدأ"
+    ],
+    "ruleTitle": "المبتدأ",
+    "explanation": "اسم بدأت به الجملة الاسمية فهو مبتدأ مرفوع.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e37",
+    "sentence": "وَقَفَ الرَّجُلُ عِنْدَ البَابِ.",
+    "targetWord": "الرَّجُلُ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مبتدأ مرفوع بالضمة",
+      "مضاف إليه مجرور بالكسرة"
+    ],
+    "correctAnswer": "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الفاعل",
+    "explanation": "الرجل هو الذي قام بفعل الوقوف.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e38",
+    "sentence": "جَادَ الكَرِيمُ بِالمَالِ.",
+    "targetWord": "المَالِ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "اسم مجرور وعلامة جره الكسرة الظاهرة",
+      "مفعول به منصوب بالفتحة",
+      "خبر مرفوع بالضمة"
+    ],
+    "correctAnswer": "اسم مجرور وعلامة جره الكسرة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الاسم المجرور",
+    "explanation": "دخلت الباء (حرف جر) على المال فجُرّ بالكسرة.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e39",
+    "sentence": "نَسِيتُ المِفْتَاحَ.",
+    "targetWord": "المِفْتَاحَ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+      "فاعل مرفوع بالضمة",
+      "خبر مرفوع بالضمة"
+    ],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المفعول به",
+    "explanation": "التاء فاعل، والمفتاح وقع عليه فعل النسيان فهو مفعول به.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e40",
+    "sentence": "المَاءُ عَذْبٌ.",
+    "targetWord": "عَذْبٌ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مبتدأ مرفوع بالضمة",
+      "فاعل مرفوع بالضمة"
+    ],
+    "correctAnswer": "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الخبر",
+    "explanation": "كلمة (عذب) تخبر عن الماء فهي خبر مرفوع بالضمة.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_m01",
+    "sentence": "ذَهَبَ الوَلَدُ إِلَى المَدْرَسَةِ.",
+    "targetWord": "المَدْرَسَةِ",
+    "difficulty": "medium",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "اسم مجرور وعلامة جره الكسرة الظاهرة",
+    "acceptedAnswers": [
+      "اسم مجرور وعلامة جره الكسرة الظاهرة",
+      "اسم مجرور وعلامة جره الكسرة",
+      "اسم مجرور بالكسرة",
+      "اسم مجرور"
+    ],
+    "ruleTitle": "الاسم المجرور بحرف الجر",
+    "explanation": "جاءت كلمة المدرسة بعد حرف الجر (إلى) فجُرَّت بالكسرة الظاهرة.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m02",
+    "sentence": "إِنَّ الصِّدْقَ مُنْجٍ.",
+    "targetWord": "الصِّدْقَ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "اسم إنّ منصوب وعلامة نصبه الفتحة الظاهرة",
+      "مبتدأ مرفوع وعلامة رفعه الضمة",
+      "خبر إنّ مرفوع وعلامة رفعه الضمة"
+    ],
+    "correctAnswer": "اسم إنّ منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "إنّ وأخواتها",
+    "explanation": "تدخل (إنّ) على الجملة الاسمية فتنصب المبتدأ ويُسمّى اسمها.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m03",
+    "sentence": "كَانَ الجَوُّ لَطِيفاً.",
+    "targetWord": "لَطِيفاً",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "خبر كان منصوب وعلامة نصبه الفتحة الظاهرة",
+      "اسم كان مرفوع وعلامة رفعه الضمة",
+      "حال منصوبة وعلامة نصبها الفتحة"
+    ],
+    "correctAnswer": "خبر كان منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "كان وأخواتها",
+    "explanation": "الأفعال الناسخة ترفع المبتدأ ويُسمى اسمها وتنصب الخبر ويُسمى خبرها.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m04",
+    "sentence": "حَضَرَ الطَّالِبَانِ مُبَكِّراً.",
+    "targetWord": "الطَّالِبَانِ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "فاعل مرفوع وعلامة رفعه الألف لأنه مثنى",
+      "فاعل مرفوع وعلامة رفعه الضمة",
+      "مبتدأ مرفوع وعلامة رفعه الألف"
+    ],
+    "correctAnswer": "فاعل مرفوع وعلامة رفعه الألف لأنه مثنى",
+    "acceptedAnswers": [],
+    "ruleTitle": "إعراب المثنى",
+    "explanation": "المثنى يُرفع بالألف ويُنصب ويُجر بالياء.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m05",
+    "sentence": "رَأَيْتُ المُعَلِّمِينَ فِي الصَّفِّ.",
+    "targetWord": "المُعَلِّمِينَ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "مفعول به منصوب وعلامة نصبه الياء لأنه جمع مذكر سالم",
+      "مفعول به منصوب وعلامة نصبه الفتحة",
+      "فاعل مرفوع وعلامة رفعه الواو"
+    ],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الياء لأنه جمع مذكر سالم",
+    "acceptedAnswers": [],
+    "ruleTitle": "جمع المذكر السالم",
+    "explanation": "جمع المذكر السالم يُرفع بالواو ويُنصب ويُجر بالياء.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m06",
+    "sentence": "كِتَابُ الطَّالِبِ مُفِيدٌ.",
+    "targetWord": "الطَّالِبِ",
+    "difficulty": "medium",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "مضاف إليه مجرور وعلامة جره الكسرة الظاهرة",
+    "acceptedAnswers": [
+      "مضاف إليه مجرور وعلامة جره الكسرة الظاهرة",
+      "مضاف إليه مجرور بالكسرة",
+      "مضاف إليه مجرور",
+      "مضاف إليه"
+    ],
+    "ruleTitle": "الإضافة (المضاف إليه)",
+    "explanation": "أُضيفت كلمة (كتاب) النكرة إلى كلمة (الطالب) المعرفة لتحديدها.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m07",
+    "sentence": "جَاءَ الطَّالِبُ المُجْتَهِدُ.",
+    "targetWord": "المُجْتَهِدُ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "نعت مرفوع وعلامة رفعه الضمة الظاهرة",
+      "خبر مرفوع وعلامة رفعه الضمة",
+      "فاعل مرفوع وعلامة رفعه الضمة"
+    ],
+    "correctAnswer": "نعت مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "النعت (الصفة)",
+    "explanation": "طابقت كلمة (المجتهد) كلمة (الطالب) في التعريف والإفراد والتذكير والرفع لوصفها.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m08",
+    "sentence": "لَنْ أَتْرُكَ الصَّلَاةَ.",
+    "targetWord": "أَتْرُكَ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع منصوب بلن وعلامة نصبه الفتحة الظاهرة",
+      "فعل مضارع مرفوع بالضمة",
+      "فعل مضارع مجزوم بالسكون"
+    ],
+    "correctAnswer": "فعل مضارع منصوب بلن وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "نصب الفعل المضارع",
+    "explanation": "(لن) من أدوات نصب الفعل المضارع.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m09",
+    "sentence": "لَمْ يَذْهَبْ خَالِدٌ.",
+    "targetWord": "يَذْهَبْ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع مجزوم بلم وعلامة جزمه السكون",
+      "فعل مضارع منصوب بالفتحة",
+      "فعل ماضٍ مبني على السكون"
+    ],
+    "correctAnswer": "فعل مضارع مجزوم بلم وعلامة جزمه السكون",
+    "acceptedAnswers": [],
+    "ruleTitle": "جزم الفعل المضارع",
+    "explanation": "(لم) أداة جزم تنفي الفعل وتقلبه للماضي.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m10",
+    "sentence": "عَادَ الجُنْدِيُّ مُبْتَسِماً.",
+    "targetWord": "مُبْتَسِماً",
+    "difficulty": "medium",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "حال منصوبة وعلامة نصبها الفتحة الظاهرة",
+    "acceptedAnswers": [
+      "حال منصوبة وعلامة نصبها الفتحة الظاهرة",
+      "حال منصوب وعلامة نصبه الفتحة",
+      "حال منصوبة بالفتحة",
+      "حال منصوب",
+      "حال منصوبة",
+      "حال"
+    ],
+    "ruleTitle": "الحال المفردة",
+    "explanation": "تبيّن هيئة الجندي عند عودته وتصلح جواباً لـ (كيف؟).",
+    "alternativeNote": "يجوز تذكير لفظ (حال) أو تأنيثه في الإعراب.",
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m11",
+    "sentence": "وَقَفَ العُصْفُورُ فَوْقَ الشَّجَرَةِ.",
+    "targetWord": "فَوْقَ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "ظرف مكان منصوب وعلامة نصبه الفتحة الظاهرة",
+      "حرف جر مبني على الفتح",
+      "مفعول به منصوب بالفتحة"
+    ],
+    "correctAnswer": "ظرف مكان منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "ظرف المكان",
+    "explanation": "يدل (فوق) على مكان وقوع الفعل.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m12",
+    "sentence": "كُرِّمَتِ المُجْتَهِدَاتُ.",
+    "targetWord": "المُجْتَهِدَاتُ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "نائب فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فاعل مرفوع وعلامة رفعه الضمة",
+      "مفعول به منصوب بالكسرة"
+    ],
+    "correctAnswer": "نائب فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "نائب الفاعل",
+    "explanation": "الفعل (كُرِّمَ) مبني للمجهول وما ينوب عن الفاعل يُرفع.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m13",
+    "sentence": "لَعَلَّ النَّصْرَ قَرِيبٌ.",
+    "targetWord": "قَرِيبٌ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "خبر لعلّ مرفوع وعلامة رفعه الضمة الظاهرة",
+      "اسم لعلّ مرفوع بالضمة",
+      "نعت مرفوع بالضمة"
+    ],
+    "correctAnswer": "خبر لعلّ مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "إنّ وأخواتها",
+    "explanation": "(لعلّ) من أخوات إنّ تنصب اسمها وترفع خبرها.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m14",
+    "sentence": "أَصْبَحَ الطِّفْلُ نَشِيطاً.",
+    "targetWord": "الطِّفْلُ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "اسم أصبح مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فاعل مرفوع بالضمة",
+      "خبر أصبح منصوب بالفتحة"
+    ],
+    "correctAnswer": "اسم أصبح مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "كان وأخواتها",
+    "explanation": "(أصبح) فعل ناسخ يرفع الاسم وينصب الخبر.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m15",
+    "sentence": "صَامَ المُسْلِمُونَ رَمَضَانَ.",
+    "targetWord": "المُسْلِمُونَ",
+    "difficulty": "medium",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "فاعل مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم",
+    "acceptedAnswers": [
+      "فاعل مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم",
+      "فاعل مرفوع بالواو",
+      "فاعل مرفوع وعلامة رفعه الواو"
+    ],
+    "ruleTitle": "جمع المذكر السالم",
+    "explanation": "المسلمون قاموا بالصيام وعلامة رفع جمع المذكر السالم هي الواو.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m16",
+    "sentence": "سَلَّمْتُ عَلَى الصَّدِيقَيْنِ.",
+    "targetWord": "الصَّدِيقَيْنِ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "اسم مجرور بعلى وعلامة جره الياء لأنه مثنى",
+      "اسم مجرور وعلامة جره الكسرة",
+      "مفعول به منصوب بالياء"
+    ],
+    "correctAnswer": "اسم مجرور بعلى وعلامة جره الياء لأنه مثنى",
+    "acceptedAnswers": [],
+    "ruleTitle": "إعراب المثنى",
+    "explanation": "المثنى يُجر وعلامة جره الياء.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m17",
+    "sentence": "رَكَضْتُ سَرِيعاً صَبَاحاً.",
+    "targetWord": "صَبَاحاً",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "ظرف زمان منصوب وعلامة نصبه الفتحة الظاهرة",
+      "ظرف مكان منصوب بالفتحة",
+      "حال منصوبة بالفتحة"
+    ],
+    "correctAnswer": "ظرف زمان منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "ظرف الزمان",
+    "explanation": "يدل (صباحاً) على زمن وقوع الفعل.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m18",
+    "sentence": "شَكَرَ المُدِيرُ المُوَظَّفَاتِ.",
+    "targetWord": "المُوَظَّفَاتِ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "مفعول به منصوب وعلامة نصبه الكسرة لأنه جمع مؤنث سالم",
+      "مفعول به منصوب وعلامة نصبه الفتحة",
+      "اسم مجرور بالكسرة"
+    ],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الكسرة لأنه جمع مؤنث سالم",
+    "acceptedAnswers": [],
+    "ruleTitle": "جمع المؤنث السالم",
+    "explanation": "يُنصب جمع المؤنث السالم بالكسرة نيابة عن الفتحة.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m19",
+    "sentence": "فَرِحَ الأَبُ وَالأُمُّ.",
+    "targetWord": "الأُمُّ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "اسم معطوف مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فاعل ثانٍ مرفوع بالضمة",
+      "نعت مرفوع بالضمة"
+    ],
+    "correctAnswer": "اسم معطوف مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "العطف",
+    "explanation": "تبع ما بعد الواو المعطوفَ عليه (الأب) في الرفع.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m20",
+    "sentence": "اِنْتَصَرَ الجَيْشُ اِنْتِصَاراً.",
+    "targetWord": "اِنْتِصَاراً",
+    "difficulty": "medium",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "مفعول مطلق منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [
+      "مفعول مطلق منصوب وعلامة نصبه الفتحة الظاهرة",
+      "مفعول مطلق منصوب بالفتحة",
+      "مفعول مطلق منصوب",
+      "مفعول مطلق"
+    ],
+    "ruleTitle": "المفعول المطلق",
+    "explanation": "مصدر منصوب مأخوذ من لفظ الفعل (انتصر) لتأكيده.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m21",
+    "sentence": "يَجْتَهِدُ الطَّالِبُ كَيْ يَنْجَحَ.",
+    "targetWord": "يَنْجَحَ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع منصوب بكي وعلامة نصبه الفتحة الظاهرة",
+      "فعل مضارع مرفوع بالضمة",
+      "فعل مضارع مجزوم بالسكون"
+    ],
+    "correctAnswer": "فعل مضارع منصوب بكي وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "نصب المضارع",
+    "explanation": "(كي) من أدوات نصب الفعل المضارع.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m22",
+    "sentence": "لَا تُهْمِلْ دُرُوسَكَ.",
+    "targetWord": "تُهْمِلْ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع مجزوم بلا الناهية وعلامة جزمه السكون",
+      "فعل أمر مبني على السكون",
+      "فعل مضارع مرفوع بالضمة"
+    ],
+    "correctAnswer": "فعل مضارع مجزوم بلا الناهية وعلامة جزمه السكون",
+    "acceptedAnswers": [],
+    "ruleTitle": "جزم المضارع",
+    "explanation": "(لا) الناهية تجزم الفعل المضارع.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m23",
+    "sentence": "بُورِكَ الجَهْدُ المُبْذُولُ.",
+    "targetWord": "الجَهْدُ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "نائب فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فاعل مرفوع بالضمة",
+      "مبتدأ مرفوع بالضمة"
+    ],
+    "correctAnswer": "نائب فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "نائب الفاعل",
+    "explanation": "الفعل (بُورِكَ) مبني للمجهول.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m24",
+    "sentence": "صَوْتُ البُلْبُلِ جَمِيلٌ.",
+    "targetWord": "البُلْبُلِ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "مضاف إليه مجرور وعلامة جره الكسرة الظاهرة",
+      "نعت مجرور بالكسرة",
+      "اسم مجرور بحرف جر"
+    ],
+    "correctAnswer": "مضاف إليه مجرور وعلامة جره الكسرة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المضاف إليه",
+    "explanation": "وضّح الاسم (البلبل) المقصود بـ (صوت) فهو مضاف إليه مجرور.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m25",
+    "sentence": "لَيْتَ الشَّبَابَ يَعُودُ.",
+    "targetWord": "الشَّبَابَ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "اسم ليت منصوب وعلامة نصبه الفتحة الظاهرة",
+      "مبتدأ مرفوع بالضمة",
+      "مفعول به منصوب بالفتحة"
+    ],
+    "correctAnswer": "اسم ليت منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "إنّ وأخواتها",
+    "explanation": "(ليت) حرف ناسخ يفيد التمني ينصب المبتدأ.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m26",
+    "sentence": "ظَلَّ الطَّالِبُ يَذَاكِرُ.",
+    "targetWord": "الطَّالِبُ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "اسم ظلّ مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فاعل مرفوع بالضمة",
+      "خبر ظلّ مرفوع بالضمة"
+    ],
+    "correctAnswer": "اسم ظلّ مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "كان وأخواتها",
+    "explanation": "(ظلّ) فعل ناسخ يرفع المبتدأ ويسمى اسمه.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m27",
+    "sentence": "قَرَأْتُ كِتَابَيْنِ جَدِيدَيْنِ.",
+    "targetWord": "كِتَابَيْنِ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "مفعول به منصوب وعلامة نصبه الياء لأنه مثنى",
+      "مفعول به منصوب بالفتحة",
+      "مضاف إليه مجرور بالياء"
+    ],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الياء لأنه مثنى",
+    "acceptedAnswers": [],
+    "ruleTitle": "إعراب المثنى",
+    "explanation": "المثنى يُنصب وعلامة نصبه الياء.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m28",
+    "sentence": "العِلْمُ مِفْتَاحُ التَّقَدُّمِ.",
+    "targetWord": "التَّقَدُّمِ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "مضاف إليه مجرور وعلامة جره الكسرة الظاهرة",
+      "خبر مرفوع بالضمة",
+      "نعت مجرور بالكسرة"
+    ],
+    "correctAnswer": "مضاف إليه مجرور وعلامة جره الكسرة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المضاف إليه",
+    "explanation": "أُضيف (مفتاح) إلى (التقدم) لتعريفه.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m29",
+    "sentence": "قَاتَلَ الجُنُودُ قِتَالاً عَنِيفاً.",
+    "targetWord": "عَنِيفاً",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "نعت منصوب وعلامة نصبه الفتحة الظاهرة",
+      "مفعول مطلق منصوب بالفتحة",
+      "حال منصوبة بالفتحة"
+    ],
+    "correctAnswer": "نعت منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "النعت",
+    "explanation": "وصف كلمة (قتالاً) وطابقها في النصب والتنكير.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m30",
+    "sentence": "أُحِبُّ أَنْ أَتَعَلَّمَ.",
+    "targetWord": "أَتَعَلَّمَ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع منصوب بأن وعلامة نصبه الفتحة الظاهرة",
+      "فعل مضارع مرفوع بالضمة",
+      "فعل أمر مبني على الفتح"
+    ],
+    "correctAnswer": "فعل مضارع منصوب بأن وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "نصب المضارع",
+    "explanation": "(أن) حرف مصدري ونصب.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m31",
+    "sentence": "لِتَدْرُسْ بِجِدٍّ.",
+    "targetWord": "تَدْرُسْ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع مجزوم بلام الأمر وعلامة جزمه السكون",
+      "فعل مضارع منصوب بالفتحة",
+      "فعل أمر مبني على السكون"
+    ],
+    "correctAnswer": "فعل مضارع مجزوم بلام الأمر وعلامة جزمه السكون",
+    "acceptedAnswers": [],
+    "ruleTitle": "لام الأمر",
+    "explanation": "اللام المكسورة الداخلة على المضارع تفيد الأمر وتجزمه.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m32",
+    "sentence": "رَجَعَتِ الطَّيُورُ إِلَى أَعْشَاشِهَا.",
+    "targetWord": "أَعْشَاشِهَا",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "اسم مجرور وعلامة جره الكسرة الظاهرة",
+      "مضاف إليه مجرور بالكسرة",
+      "مفعول به منصوب"
+    ],
+    "correctAnswer": "اسم مجرور وعلامة جره الكسرة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الاسم المجرور",
+    "explanation": "سبق بحرف الجر (إلى) والهاء في محل جر مضاف إليه.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m33",
+    "sentence": "نَامَتِ البِنْتُ هَادِئَةً.",
+    "targetWord": "هَادِئَةً",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "حال منصوبة وعلامة نصبها الفتحة الظاهرة",
+      "خبر كان منصوب بالفتحة",
+      "نعت مرفوع بالضمة"
+    ],
+    "correctAnswer": "حال منصوبة وعلامة نصبها الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الحال",
+    "explanation": "تبيّن هيئة البنت أثناء نومها.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m34",
+    "sentence": "المُعَلِّمُونَ مُخْلِصُونَ.",
+    "targetWord": "مُخْلِصُونَ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "خبر مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم",
+      "مبتدأ مرفوع بالواو",
+      "نعت مرفوع بالضمة"
+    ],
+    "correctAnswer": "خبر مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم",
+    "acceptedAnswers": [],
+    "ruleTitle": "جمع المذكر السالم",
+    "explanation": "الخبر جمع مذكر سالم فيُرفع بالواو.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m35",
+    "sentence": "كُتِبَ الدَّرْسُ بِخَطٍّ وَاضِحٍ.",
+    "targetWord": "الدَّرْسُ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "نائب فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مفعول به منصوب بالفتحة",
+      "فاعل مرفوع بالضمة"
+    ],
+    "correctAnswer": "نائب فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "نائب الفاعل",
+    "explanation": "جاء بعد الفعل المبني للمجهول (كُتِبَ).",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m36",
+    "sentence": "دَخَلَ الطُّلَّابُ ثُمَّ المُعَلِّمُ.",
+    "targetWord": "المُعَلِّمُ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "اسم معطوف مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فاعل مرفوع بالضمة",
+      "مضاف إليه مجرور بالكسرة"
+    ],
+    "correctAnswer": "اسم معطوف مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "العطف",
+    "explanation": "(ثم) حرف عطف يفيد الترتيب مع التراخي.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m37",
+    "sentence": "صَارَ المَاءُ ثَلْجاً.",
+    "targetWord": "ثَلْجاً",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "خبر صار منصوب وعلامة نصبه الفتحة الظاهرة",
+      "تمييز منصوب بالفتحة",
+      "مفعول به منصوب بالفتحة"
+    ],
+    "correctAnswer": "خبر صار منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "كان وأخواتها",
+    "explanation": "(صار) فعل ناسخ يفيد التحويل وينصب الخبر.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m38",
+    "sentence": "جَلَسْتُ تَحْتَ الشَّجَرَةِ.",
+    "targetWord": "تَحْتَ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "ظرف مكان منصوب وعلامة نصبه الفتحة الظاهرة",
+      "حرف جر مبني على الفتح",
+      "مفعول به منصوب بالفتحة"
+    ],
+    "correctAnswer": "ظرف مكان منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "ظرف المكان",
+    "explanation": "يدل (تحت) على مكان الجلوس.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m39",
+    "sentence": "كَأَنَّ الجُنْدِيَّ أَسَدٌ.",
+    "targetWord": "أَسَدٌ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "خبر كأنّ مرفوع وعلامة رفعه الضمة الظاهرة",
+      "اسم كأنّ منصوب بالفتحة",
+      "نعت مرفوع بالضمة"
+    ],
+    "correctAnswer": "خبر كأنّ مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "إنّ وأخواتها",
+    "explanation": "(كأنّ) تفيد التشبيه وترفع الخبر.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m40",
+    "sentence": "ضَرَبْتُ الكُرَةَ ضَرْبَتَيْنِ.",
+    "targetWord": "ضَرْبَتَيْنِ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "مفعول مطلق منصوب وعلامة نصبه الياء لأنه مثنى",
+      "مفعول به منصوب بالياء",
+      "حال منصوبة بالياء"
+    ],
+    "correctAnswer": "مفعول مطلق منصوب وعلامة نصبه الياء لأنه مثنى",
+    "acceptedAnswers": [],
+    "ruleTitle": "المفعول المطلق المبيّن للعدد",
+    "explanation": "يدل على عدد مرات وقوع الفعل وعلامة نصبه الياء.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_h01",
+    "sentence": "يَسْعَى المُؤْمِنُ لِلْخَيْرِ.",
+    "targetWord": "يَسْعَى",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع مرفوع وعلامة رفعه الضمة المقدرة للتعذر",
+      "فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فعل ماضٍ مبني على الفتح المقدر"
+    ],
+    "correctAnswer": "فعل مضارع مرفوع وعلامة رفعه الضمة المقدرة للتعذر",
+    "acceptedAnswers": [],
+    "ruleTitle": "المضارع المعتل بالألف",
+    "explanation": "تُقدَّر الضمة على الألف للتعذر لأنها لا تقبل الحركات.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h02",
+    "sentence": "مَا الحَيَاةُ إِلَّا مَسْرَحٌ كَبِيرٌ.",
+    "targetWord": "مَسْرَحٌ",
+    "difficulty": "hard",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [
+      "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+      "خبر مرفوع وعلامة رفعه الضمة",
+      "خبر مرفوع بالضمة",
+      "خبر مرفوع",
+      "خبر"
+    ],
+    "ruleTitle": "الاستثناء المفرّغ",
+    "explanation": "الكلام منفي وناقص، فتُلغى (إلا) ويُعرب ما بعدها حسب موقعه.",
+    "alternativeNote": "يُعد أسلوب قصر يفيد التوكيد.",
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h03",
+    "sentence": "أَبُوكَ رَجُلٌ كَرِيمٌ.",
+    "targetWord": "أَبُوكَ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "مبتدأ مرفوع وعلامة رفعه الواو لأنه من الأسماء الخمسة",
+      "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فاعل مرفوع وعلامة رفعه الواو"
+    ],
+    "correctAnswer": "مبتدأ مرفوع وعلامة رفعه الواو لأنه من الأسماء الخمسة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الأسماء الخمسة",
+    "explanation": "تُرفع الأسماء الخمسة بالواو إذا أُضيفت لغير ياء المتكلم.",
+    "alternativeNote": "الكاف في محل جر مضاف إليه.",
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h04",
+    "sentence": "لَا تَنْسَ ذِكْرَ اللَّهِ.",
+    "targetWord": "تَنْسَ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع مجزوم وعلامة جزمه حذف حرف العلة",
+      "فعل مضارع مجزوم وعلامة جزمه السكون",
+      "فعل مضارع منصوب وعلامة نصبه الفتحة"
+    ],
+    "correctAnswer": "فعل مضارع مجزوم وعلامة جزمه حذف حرف العلة",
+    "acceptedAnswers": [],
+    "ruleTitle": "جزم المضارع المعتل الآخر",
+    "explanation": "(لا) الناهية حذفت الألف وبقيت الفتحة دليلاً عليها.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h05",
+    "sentence": "اِجْتَهَدَ الطَّالِبُ طَلَباً لِلنَّجَاحِ.",
+    "targetWord": "طَلَباً",
+    "difficulty": "hard",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "مفعول لأجله منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [
+      "مفعول لأجله منصوب وعلامة نصبه الفتحة الظاهرة",
+      "مفعول لأجله منصوب بالفتحة",
+      "مفعول لأجله منصوب",
+      "مفعول لأجله",
+      "مفعول له"
+    ],
+    "ruleTitle": "المفعول لأجله",
+    "explanation": "مصدر قلبي منصوب يبيّن سبب وقوع الفعل.",
+    "alternativeNote": "يُسمى أيضاً (المفعول له).",
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h06",
+    "sentence": "أَصْبَحَ المُهَنْدِسُونَ يُبْدِعُونَ.",
+    "targetWord": "يُبْدِعُونَ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع مرفوع وعلامة رفعه ثبوت النون لأنه من الأفعال الخمسة",
+      "فعل مضارع مرفوع وعلامة رفعه الضمة المقدرة",
+      "فعل مضارع مرفوع وعلامة رفعه الواو"
+    ],
+    "correctAnswer": "فعل مضارع مرفوع وعلامة رفعه ثبوت النون لأنه من الأفعال الخمسة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الأفعال الخمسة",
+    "explanation": "تُرفع الأفعال الخمسة بثبوت النون وتُنصب وتُجزم بحذفها.",
+    "alternativeNote": "الجملة الفعلية في محل نصب خبر أصبح.",
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h07",
+    "sentence": "اِشْتَرَيْتُ قَلَمَيْنِ اثْنَيْنِ.",
+    "targetWord": "اثْنَيْنِ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "نعت منصوب وعلامة نصبه الياء لأنه ملحق بالمثنى",
+      "توكيد معنوي منصوب وعلامة نصبه الياء",
+      "بدل منصوب وعلامة نصبه الفتحة"
+    ],
+    "correctAnswer": "نعت منصوب وعلامة نصبه الياء لأنه ملحق بالمثنى",
+    "acceptedAnswers": [],
+    "ruleTitle": "الملحق بالمثنى",
+    "explanation": "(اثنان واثنتان) ملحقان بالمثنى ويعربان إعرابه.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h08",
+    "sentence": "قَرَأْتُ عِشْرِينَ كِتَاباً.",
+    "targetWord": "كِتَاباً",
+    "difficulty": "hard",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "تمييز منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [
+      "تمييز منصوب وعلامة نصبه الفتحة الظاهرة",
+      "تمييز منصوب بالفتحة",
+      "تمييز منصوب",
+      "تمييز"
+    ],
+    "ruleTitle": "تمييز العدد",
+    "explanation": "الأعداد من 11 إلى 99 يكون تمييزها مفرداً منصوباً.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h09",
+    "sentence": "يَقْضِي القَاضِي بِالحَقِّ.",
+    "targetWord": "القَاضِي",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "فاعل مرفوع وعلامة رفعه الضمة المقدرة للثقل",
+      "فاعل مرفوع وعلامة رفعه الضمة المقدرة للتعذر",
+      "فاعل مرفوع وعلامة رفعه الضمة الظاهرة"
+    ],
+    "correctAnswer": "فاعل مرفوع وعلامة رفعه الضمة المقدرة للثقل",
+    "acceptedAnswers": [],
+    "ruleTitle": "الاسم المنقوص",
+    "explanation": "تُقدَّر الضمة والكسرة على الياء للثقل لا للتعذر.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h10",
+    "sentence": "مَا أَجْمَلَ السَّمَاءَ!",
+    "targetWord": "السَّمَاءَ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+      "خبر مرفوع وعلامة رفعه الضمة",
+      "فاعل مرفوع وعلامة رفعه الضمة"
+    ],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "أسلوب التعجب",
+    "explanation": "في صيغة (ما أفعله) يُعرب المتعجب منه مفعولاً به.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h11",
+    "sentence": "عَادَ الطُّلَّابُ جَمِيعُهُمْ.",
+    "targetWord": "جَمِيعُهُمْ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "توكيد معنوي مرفوع وعلامة رفعه الضمة الظاهرة",
+      "حال منصوبة وعلامة نصبها الفتحة",
+      "بدل مرفوع وعلامة رفعه الضمة"
+    ],
+    "correctAnswer": "توكيد معنوي مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "التوكيد المعنوي",
+    "explanation": "اتصلت كلمة (جميع) بضمير يطابق المؤكَّد.",
+    "alternativeNote": "أما (جميعاً) المنوّنة فغالباً تُعرب حالاً.",
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h12",
+    "sentence": "إِنَّمَا المُؤْمِنُونَ إِخْوَةٌ.",
+    "targetWord": "المُؤْمِنُونَ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "مبتدأ مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم",
+      "اسم إنّ منصوب وعلامة نصبه الواو",
+      "خبر مرفوع وعلامة رفعه الواو"
+    ],
+    "correctAnswer": "مبتدأ مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم",
+    "acceptedAnswers": [],
+    "ruleTitle": "(ما) الكافة",
+    "explanation": "إذا اتصلت (ما) بـ (إنّ) كفّتها عن العمل.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h13",
+    "sentence": "رَأَيْتُ أَخَاكَ فِي السُّوقِ.",
+    "targetWord": "أَخَاكَ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "مفعول به منصوب وعلامة نصبه الألف لأنه من الأسماء الخمسة",
+      "مفعول به منصوب بالفتحة",
+      "فاعل مرفوع بالألف"
+    ],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الألف لأنه من الأسماء الخمسة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الأسماء الخمسة",
+    "explanation": "تُنصب الأسماء الخمسة بالألف.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h14",
+    "sentence": "سَلَّمْتُ عَلَى حَمِيكَ.",
+    "targetWord": "حَمِيكَ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "اسم مجرور وعلامة جره الياء لأنه من الأسماء الخمسة",
+      "اسم مجرور وعلامة جره الكسرة",
+      "مضاف إليه مجرور بالياء"
+    ],
+    "correctAnswer": "اسم مجرور وعلامة جره الياء لأنه من الأسماء الخمسة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الأسماء الخمسة",
+    "explanation": "تُجر الأسماء الخمسة بالياء.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h15",
+    "sentence": "الطُّلَّابُ لَنْ يُهْمِلُوا دُرُوسَهُمْ.",
+    "targetWord": "يُهْمِلُوا",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع منصوب بلن وعلامة نصبه حذف النون",
+      "فعل مضارع مجزوم بحذف النون",
+      "فعل مضارع منصوب بالفتحة"
+    ],
+    "correctAnswer": "فعل مضارع منصوب بلن وعلامة نصبه حذف النون",
+    "acceptedAnswers": [],
+    "ruleTitle": "الأفعال الخمسة",
+    "explanation": "تُنصب الأفعال الخمسة بحذف النون.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h16",
+    "sentence": "لَا تَدْعُ إِلَى الشَّرِّ.",
+    "targetWord": "تَدْعُ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع مجزوم وعلامة جزمه حذف حرف العلة",
+      "فعل مضارع مرفوع بالضمة المقدرة",
+      "فعل أمر مبني على حذف الواو"
+    ],
+    "correctAnswer": "فعل مضارع مجزوم وعلامة جزمه حذف حرف العلة",
+    "acceptedAnswers": [],
+    "ruleTitle": "جزم المضارع المعتل",
+    "explanation": "حُذفت الواو وبقيت الضمة دليلاً عليها.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h17",
+    "sentence": "حَضَرَ الخَلِيفَةُ عُمَرُ.",
+    "targetWord": "عُمَرُ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "بدل مطابق مرفوع وعلامة رفعه الضمة الظاهرة",
+      "نعت مرفوع وعلامة رفعه الضمة",
+      "توكيد لفظي مرفوع"
+    ],
+    "correctAnswer": "بدل مطابق مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "البدل المطابق",
+    "explanation": "العَلَم بعد اللقب أو الوظيفة يُعرب بدلاً مطابقاً.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h18",
+    "sentence": "سِرْتُ وَالشَّاطِئَ.",
+    "targetWord": "الشَّاطِئَ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "مفعول معه منصوب وعلامة نصبه الفتحة الظاهرة",
+      "اسم معطوف مرفوع بالضمة",
+      "ظرف مكان منصوب بالفتحة"
+    ],
+    "correctAnswer": "مفعول معه منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المفعول معه",
+    "explanation": "الواو هنا للمعية لأن الشاطئ لا يسير مع الإنسان.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h19",
+    "sentence": "نِعْمَ الصِّفَةُ الصِّدْقُ.",
+    "targetWord": "الصِّدْقُ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "مبتدأ مؤخر مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فاعل مرفوع وعلامة رفعه الضمة",
+      "مفعول به منصوب بالفتحة"
+    ],
+    "correctAnswer": "مبتدأ مؤخر مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "أسلوب المدح",
+    "explanation": "المخصوص بالمدح يُعرب مبتدأً مؤخراً.",
+    "alternativeNote": "يجوز أيضاً إعرابه خبراً لمبتدأ محذوف وجوباً تقديره (هو).",
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h20",
+    "sentence": "يَا طَالِبَ العِلْمِ اجْتَهِدْ.",
+    "targetWord": "طَالِبَ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "منادى مضاف منصوب وعلامة نصبه الفتحة الظاهرة",
+      "مبتدأ مرفوع بالضمة",
+      "مفعول به منصوب بالفتحة"
+    ],
+    "correctAnswer": "منادى مضاف منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المنادى المضاف",
+    "explanation": "المنادى المضاف حكمه النصب.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h21",
+    "sentence": "لَا رَجُلَ فِي الدَّارِ.",
+    "targetWord": "رَجُلَ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "اسم لا النافية للجنس مبني على الفتح في محل نصب",
+      "اسم لا منصوب وعلامة نصبه الفتحة",
+      "مبتدأ مرفوع بالضمة"
+    ],
+    "correctAnswer": "اسم لا النافية للجنس مبني على الفتح في محل نصب",
+    "acceptedAnswers": [],
+    "ruleTitle": "لا النافية للجنس",
+    "explanation": "إذا كان اسم لا مفرداً يُبنى على ما يُنصب به.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h22",
+    "sentence": "إِنْ تَجْتَهِدْ تَنْجَحْ.",
+    "targetWord": "تَنْجَحْ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع مجزوم لأنه جواب الشرط وعلامة جزمه السكون",
+      "فعل مضارع مرفوع بالضمة",
+      "فعل مضارع منصوب بالفتحة"
+    ],
+    "correctAnswer": "فعل مضارع مجزوم لأنه جواب الشرط وعلامة جزمه السكون",
+    "acceptedAnswers": [],
+    "ruleTitle": "أسلوب الشرط",
+    "explanation": "(إنْ) أداة شرط تجزم فعلين: فعل الشرط وجوابه.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h23",
+    "sentence": "حَضَرَ الطُّلَّابُ إِلَّا وَاحِداً.",
+    "targetWord": "وَاحِداً",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "مستثنى منصوب وعلامة نصبه الفتحة الظاهرة",
+      "بدل مرفوع بالضمة",
+      "خبر مرفوع بالضمة"
+    ],
+    "correctAnswer": "مستثنى منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الاستثناء التام المثبت",
+    "explanation": "إذا كان الكلام تاماً مثبتاً وجب نصب المستثنى بعد إلا.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h24",
+    "sentence": "صَلَّيْتُ فِي مَسَاجِدَ كَثِيرَةٍ.",
+    "targetWord": "مَسَاجِدَ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "اسم مجرور وعلامة جره الفتحة لأنه ممنوع من الصرف",
+      "اسم مجرور وعلامة جره الكسرة",
+      "مفعول به منصوب بالفتحة"
+    ],
+    "correctAnswer": "اسم مجرور وعلامة جره الفتحة لأنه ممنوع من الصرف",
+    "acceptedAnswers": [],
+    "ruleTitle": "الممنوع من الصرف",
+    "explanation": "صيغة منتهى الجموع تُجر بالفتحة إذا خلت من (الـ) والإضافة.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h25",
+    "sentence": "جَاءَ الفَتَى المُبْتَسِمُ.",
+    "targetWord": "الفَتَى",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "فاعل مرفوع وعلامة رفعه الضمة المقدرة للتعذر",
+      "فاعل مرفوع وعلامة رفعه الضمة المقدرة للثقل",
+      "فاعل مرفوع وعلامة رفعه الضمة الظاهرة"
+    ],
+    "correctAnswer": "فاعل مرفوع وعلامة رفعه الضمة المقدرة للتعذر",
+    "acceptedAnswers": [],
+    "ruleTitle": "الاسم المقصور",
+    "explanation": "تُقدَّر الحركات الثلاث على الألف المقصورة للتعذر.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h26",
+    "sentence": "حَضَرَ الرَّجُلُ نَفْسُهُ.",
+    "targetWord": "نَفْسُهُ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "توكيد معنوي مرفوع وعلامة رفعه الضمة الظاهرة",
+      "بدل بعض من كل مرفوع",
+      "فاعل ثانٍ مرفوع بالضمة"
+    ],
+    "correctAnswer": "توكيد معنوي مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "التوكيد المعنوي",
+    "explanation": "(نفس) و(عين) إذا اتصلتا بضمير المؤكد كانتا توكيداً.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h27",
+    "sentence": "قَطَعْتُ الطَّرِيقَ نِصْفَهُ.",
+    "targetWord": "نِصْفَهُ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "بدل بعض من كل منصوب وعلامة نصبه الفتحة الظاهرة",
+      "مفعول به ثانٍ منصوب بالفتحة",
+      "توكيد معنوي منصوب بالفتحة"
+    ],
+    "correctAnswer": "بدل بعض من كل منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "بدل البعض من الكل",
+    "explanation": "النصف جزء حقيقي من الطريق واتصل بضمير يعود عليه.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h28",
+    "sentence": "أَعْجَبَنِي الكِتَابُ أُسْلُوبُهُ.",
+    "targetWord": "أُسْلُوبُهُ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "بدل اشتمال مرفوع وعلامة رفعه الضمة الظاهرة",
+      "بدل بعض من كل مرفوع",
+      "مضاف إليه مجرور بالكسرة"
+    ],
+    "correctAnswer": "بدل اشتمال مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "بدل الاشتمال",
+    "explanation": "الأسلوب أمر معنوي يشتمل عليه الكتاب وليس جزءاً مادياً.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h29",
+    "sentence": "زَادَ المُتَفَوِّقُ عِلْماً.",
+    "targetWord": "عِلْماً",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "تمييز منصوب وعلامة نصبه الفتحة الظاهرة",
+      "مفعول به منصوب بالفتحة",
+      "حال منصوبة بالفتحة"
+    ],
+    "correctAnswer": "تمييز منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "تمييز النسبة (الملحوظ)",
+    "explanation": "أزال الإبهام عن نسبة الزيادة إلى المتفوق.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h30",
+    "sentence": "المُعَلِّمَاتُ يُدَرِّسْنَ البَنَاتِ.",
+    "targetWord": "يُدَرِّسْنَ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع مبني على السكون لاتصاله بنون النسوة",
+      "فعل مضارع مرفوع بثبوت النون",
+      "فعل مضارع مجزوم بالسكون"
+    ],
+    "correctAnswer": "فعل مضارع مبني على السكون لاتصاله بنون النسوة",
+    "acceptedAnswers": [],
+    "ruleTitle": "بناء الفعل المضارع",
+    "explanation": "يُبنى المضارع على السكون إذا اتصلت به نون النسوة.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h31",
+    "sentence": "وَاللَّهِ لَأَجْتَهِدَنَّ.",
+    "targetWord": "لَأَجْتَهِدَنَّ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع مبني على الفتح لاتصاله بنون التوكيد",
+      "فعل مضارع مرفوع وعلامة رفعه الضمة",
+      "فعل مضارع منصوب بالفتحة"
+    ],
+    "correctAnswer": "فعل مضارع مبني على الفتح لاتصاله بنون التوكيد",
+    "acceptedAnswers": [],
+    "ruleTitle": "بناء المضارع على الفتح",
+    "explanation": "يُبنى المضارع على الفتح لاتصاله المباشر بنون التوكيد.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h32",
+    "sentence": "اِشْتَعَلَ الرَّأْسُ شَيْباً.",
+    "targetWord": "شَيْباً",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "تمييز منصوب وعلامة نصبه الفتحة الظاهرة",
+      "حال منصوبة بالفتحة",
+      "مفعول مطلق منصوب بالفتحة"
+    ],
+    "correctAnswer": "تمييز منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "التمييز المحوّل عن فاعل",
+    "explanation": "الأصل: اشتعل شيب الرأس.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h33",
+    "sentence": "مَا زَالَ الأَمَلُ مَوْجُوداً.",
+    "targetWord": "مَوْجُوداً",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "خبر ما زال منصوب وعلامة نصبه الفتحة الظاهرة",
+      "حال منصوبة بالفتحة",
+      "اسم ما زال منصوب بالفتحة"
+    ],
+    "correctAnswer": "خبر ما زال منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "أخوات كان (الاستمرار)",
+    "explanation": "(ما زال) من أخوات كان وتنصب الخبر.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h34",
+    "sentence": "أَكْرِمْ بِالمُعَلِّمِ!",
+    "targetWord": "المُعَلِّمِ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "فاعل مجرور لفظاً مرفوع محلاً",
+      "اسم مجرور بحرف الجر فقط",
+      "مفعول به منصوب بالفتحة"
+    ],
+    "correctAnswer": "فاعل مجرور لفظاً مرفوع محلاً",
+    "acceptedAnswers": [],
+    "ruleTitle": "صيغة التعجب (أفعِل به)",
+    "explanation": "الباء حرف جر زائد والاسم بعدها فاعل مرفوع محلاً.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h35",
+    "sentence": "كِلَا الرَّجُلَيْنِ مُجْتَهِدٌ.",
+    "targetWord": "كِلَا",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "مبتدأ مرفوع وعلامة رفعه الضمة المقدرة",
+      "مبتدأ مرفوع وعلامة رفعه الألف",
+      "توكيد معنوي مرفوع بالألف"
+    ],
+    "correctAnswer": "مبتدأ مرفوع وعلامة رفعه الضمة المقدرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "كلا وكلتا مع الاسم الظاهر",
+    "explanation": "إذا أُضيفت (كلا) لاسم ظاهر أُعربت بالحركات المقدرة كالمقصور.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h36",
+    "sentence": "الطَّالِبَانِ كِلَاهُمَا نَاجِحَانِ.",
+    "targetWord": "كِلَاهُمَا",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "توكيد معنوي مرفوع وعلامة رفعه الألف لأنه ملحق بالمثنى",
+      "مبتدأ ثانٍ مرفوع بالضمة",
+      "خبر مرفوع بالألف"
+    ],
+    "correctAnswer": "توكيد معنوي مرفوع وعلامة رفعه الألف لأنه ملحق بالمثنى",
+    "acceptedAnswers": [],
+    "ruleTitle": "كلا وكلتا مع الضمير",
+    "explanation": "إذا أُضيفت للضمير وصح حذفها أُعربت توكيداً معنوياً بالألف.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h37",
+    "sentence": "مُنْذُ يَوْمَيْنِ لَمْ أَرَهُ.",
+    "targetWord": "يَوْمَيْنِ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "اسم مجرور بمنذ وعلامة جره الياء لأنه مثنى",
+      "ظرف زمان منصوب بالياء",
+      "مفعول به منصوب بالياء"
+    ],
+    "correctAnswer": "اسم مجرور بمنذ وعلامة جره الياء لأنه مثنى",
+    "acceptedAnswers": [],
+    "ruleTitle": "منذ ومذ الجارتان",
+    "explanation": "تُعرب (منذ) حرف جر إذا جاء بعدها اسم مجرور.",
+    "alternativeNote": "لو جاءت مرفوعة تكون منذُ مبتدأً.",
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h38",
+    "sentence": "لَا سِيَّمَا الصَّادِقُ.",
+    "targetWord": "الصَّادِقُ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "خبر لمبتدأ محذوف مرفوع وعلامة رفعه الضمة",
+      "فاعل مرفوع بالضمة",
+      "اسم لا منصوب بالفتحة"
+    ],
+    "correctAnswer": "خبر لمبتدأ محذوف مرفوع وعلامة رفعه الضمة",
+    "acceptedAnswers": [],
+    "ruleTitle": "أسلوب لا سيّما",
+    "explanation": "يجوز رفع المعرفة بعد لا سيما على أنه خبر لمبتدأ محذوف.",
+    "alternativeNote": "يجوز الجر على أنه مضاف إليه أيضاً.",
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h39",
+    "sentence": "بِئْسَ الخُلُقُ الكَذِبُ.",
+    "targetWord": "الكَذِبُ",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "مبتدأ مؤخر مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فاعل بئس مرفوع بالضمة",
+      "بدل مرفوع بالضمة"
+    ],
+    "correctAnswer": "مبتدأ مؤخر مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "أسلوب الذم",
+    "explanation": "(الخلق) فاعل بئس، و(الكذب) هو المخصوص بالذم مبتدأ مؤخر.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_h40",
+    "sentence": "وَطَنِي أَغْلَى مِنْ كُلِّ مَالٍ.",
+    "targetWord": "أَغْلَى",
+    "difficulty": "hard",
+    "type": "multipleChoice",
+    "options": [
+      "خبر مرفوع وعلامة رفعه الضمة المقدرة للتعذر",
+      "مبتدأ مؤخر مرفوع بالضمة الظاهرة",
+      "صفة مجرورة بالفتحة"
+    ],
+    "correctAnswer": "خبر مرفوع وعلامة رفعه الضمة المقدرة للتعذر",
+    "acceptedAnswers": [],
+    "ruleTitle": "اسم التفضيل المقصور",
+    "explanation": "ينتهي بألف مقصورة فتُقدَّر الضمة للتعذر.",
+    "alternativeNote": null,
+    "xpReward": 30
+  },
+  {
+    "id": "irab_e41",
+    "sentence": "السَّمَاءُ صَافِيَةٌ.",
+    "targetWord": "السَّمَاءُ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة",
+      "خبر مرفوع بالضمة",
+      "فاعل مرفوع بالضمة"
+    ],
+    "correctAnswer": "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المبتدأ",
+    "explanation": "بدأنا الجملة الاسمية بكلمة (السماء) فهي مبتدأ مرفوع بالضمة.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e42",
+    "sentence": "السَّمَاءُ صَافِيَةٌ.",
+    "targetWord": "صَافِيَةٌ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مبتدأ مرفوع بالضمة",
+      "نعت مرفوع بالضمة"
+    ],
+    "correctAnswer": "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الخبر",
+    "explanation": "أخبرت عن حالة السماء وأتمت المعنى.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e43",
+    "sentence": "جَمَعَ الوَلَدُ الأَلْعَابَ.",
+    "targetWord": "الأَلْعَابَ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+      "فاعل مرفوع بالضمة",
+      "مضاف إليه مجرور بالكسرة"
+    ],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المفعول به",
+    "explanation": "الألعاب هي التي وقع عليها فعل الجمع.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e44",
+    "sentence": "رَكِبَ المُسَافِرُ القِطَارَ.",
+    "targetWord": "المُسَافِرُ",
+    "difficulty": "easy",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [
+      "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فاعل مرفوع بالضمة",
+      "فاعل مرفوع",
+      "فاعل"
+    ],
+    "ruleTitle": "الفاعل",
+    "explanation": "المسافر هو من قام بفعل الركوب.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e45",
+    "sentence": "أَحْبَبْتُ الوَرْدَةَ.",
+    "targetWord": "أَحْبَبْتُ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فعل ماضٍ مبني على السكون",
+      "فعل مضارع مرفوع بالضمة",
+      "فعل أمر مبني على السكون"
+    ],
+    "correctAnswer": "فعل ماضٍ مبني على السكون",
+    "acceptedAnswers": [],
+    "ruleTitle": "الفعل الماضي مع تاء الفاعل",
+    "explanation": "يُبنى الماضي على السكون إذا اتصل بتاء الفاعل.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e46",
+    "sentence": "القَمَرُ مُنِيرٌ.",
+    "targetWord": "القَمَرُ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة",
+      "خبر مرفوع بالضمة",
+      "مفعول به منصوب بالفتحة"
+    ],
+    "correctAnswer": "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المبتدأ",
+    "explanation": "الاسم في بداية الجملة الاسمية مبتدأ مرفوع.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e47",
+    "sentence": "القَمَرُ مُنِيرٌ.",
+    "targetWord": "مُنِيرٌ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مبتدأ مرفوع بالضمة",
+      "فاعل مرفوع بالضمة"
+    ],
+    "correctAnswer": "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الخبر",
+    "explanation": "أتمت كلمة (منير) معنى الجملة الاسمية.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e48",
+    "sentence": "غَسَلَ الطِّفْلُ يَدَهُ.",
+    "targetWord": "يَدَهُ",
+    "difficulty": "easy",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [
+      "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+      "مفعول به منصوب بالفتحة",
+      "مفعول به منصوب",
+      "مفعول به"
+    ],
+    "ruleTitle": "المفعول به",
+    "explanation": "وقع فعل الغسل على اليد فهي مفعول به منصوب.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e49",
+    "sentence": "يُحَافِظُ المُسْلِمُ عَلَى الصَّلَاةِ.",
+    "targetWord": "الصَّلَاةِ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "اسم مجرور وعلامة جره الكسرة الظاهرة",
+      "مفعول به منصوب بالفتحة",
+      "فاعل مرفوع بالضمة"
+    ],
+    "correctAnswer": "اسم مجرور وعلامة جره الكسرة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الاسم المجرور",
+    "explanation": "سبق بحرف الجر (على) فجُر بالكسرة.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e50",
+    "sentence": "اُشْكُرْ وَالِدَيْكَ.",
+    "targetWord": "اُشْكُرْ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فعل أمر مبني على السكون",
+      "فعل ماضٍ مبني على الفتح",
+      "فعل مضارع مجزوم بالسكون"
+    ],
+    "correctAnswer": "فعل أمر مبني على السكون",
+    "acceptedAnswers": [],
+    "ruleTitle": "فعل الأمر",
+    "explanation": "يدل على طلب الشكر وهو صحيح الآخر مبني على السكون.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e51",
+    "sentence": "طَارَ العُصْفُورُ.",
+    "targetWord": "طَارَ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فعل ماضٍ مبني على الفتح",
+      "فعل مضارع مرفوع بالضمة",
+      "فعل أمر مبني على السكون"
+    ],
+    "correctAnswer": "فعل ماضٍ مبني على الفتح",
+    "acceptedAnswers": [],
+    "ruleTitle": "الفعل الماضي",
+    "explanation": "حدث الطيران وقع في الماضي.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e52",
+    "sentence": "الصِّدْقُ فَضِيلَةٌ.",
+    "targetWord": "فَضِيلَةٌ",
+    "difficulty": "easy",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [
+      "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+      "خبر مرفوع بالضمة",
+      "خبر مرفوع",
+      "خبر"
+    ],
+    "ruleTitle": "الخبر",
+    "explanation": "كلمة (فضيلة) تخبر عن المبتدأ (الصدق).",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e53",
+    "sentence": "لَبِسَ الطِّفْلُ المِعْطَفَ.",
+    "targetWord": "المِعْطَفَ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+      "فاعل مرفوع بالضمة",
+      "خبر مرفوع بالضمة"
+    ],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المفعول به",
+    "explanation": "وقع فعل اللبس على المعطف.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e54",
+    "sentence": "يَنْمُو الزَّرْعُ.",
+    "targetWord": "الزَّرْعُ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مفعول به منصوب بالفتحة",
+      "خبر مرفوع بالضمة"
+    ],
+    "correctAnswer": "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الفاعل",
+    "explanation": "الزرع هو الذي قام بفعل النمو.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e55",
+    "sentence": "الطَّعَامُ لَذِيذٌ.",
+    "targetWord": "الطَّعَامُ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة",
+      "خبر مرفوع بالضمة",
+      "فاعل مرفوع بالضمة"
+    ],
+    "correctAnswer": "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المبتدأ",
+    "explanation": "اسم بدأت به الجملة الاسمية.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e56",
+    "sentence": "بَعَثَ صَدِيقِي رِسَالَةً.",
+    "targetWord": "رِسَالَةً",
+    "difficulty": "easy",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [
+      "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+      "مفعول به منصوب بالفتحة",
+      "مفعول به منصوب",
+      "مفعول به"
+    ],
+    "ruleTitle": "المفعول به",
+    "explanation": "الرسالة هي ما وقع عليه فعل البعث.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e57",
+    "sentence": "نَجَحَ المُجْتَهِدُ فِي الاِمْتِحَانِ.",
+    "targetWord": "الاِمْتِحَانِ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "اسم مجرور وعلامة جره الكسرة الظاهرة",
+      "مفعول به منصوب بالفتحة",
+      "مضاف إليه مجرور بالكسرة"
+    ],
+    "correctAnswer": "اسم مجرور وعلامة جره الكسرة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الاسم المجرور",
+    "explanation": "وقع الاسم بعد حرف الجر (في).",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e58",
+    "sentence": "يَسْمَعُ السَّامِعُ الأَذَانَ.",
+    "targetWord": "يَسْمَعُ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فعل ماضٍ مبني على الفتح",
+      "فعل أمر مبني على السكون"
+    ],
+    "correctAnswer": "فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الفعل المضارع",
+    "explanation": "فعل مضارع مرفوع لخلوه من النواصب والجوازم.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e59",
+    "sentence": "حَصَدَ المُزَارِعُ القَمْحَ.",
+    "targetWord": "القَمْحَ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+      "فاعل مرفوع بالضمة",
+      "مبتدأ مرفوع بالضمة"
+    ],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المفعول به",
+    "explanation": "وقع فعل الحصاد على القمح.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e60",
+    "sentence": "الدَّرْسُ سَهْلٌ.",
+    "targetWord": "سَهْلٌ",
+    "difficulty": "easy",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [
+      "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+      "خبر مرفوع بالضمة",
+      "خبر مرفوع",
+      "خبر"
+    ],
+    "ruleTitle": "الخبر",
+    "explanation": "أخبرت كلمة (سهل) عن المبتدأ (الدرس).",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e61",
+    "sentence": "اِقْتَرَبَ الشِّتَاءُ.",
+    "targetWord": "الشِّتَاءُ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مبتدأ مرفوع بالضمة",
+      "مفعول به منصوب بالفتحة"
+    ],
+    "correctAnswer": "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الفاعل",
+    "explanation": "الشتاء هو الفاعل لفعل (اقترب).",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e62",
+    "sentence": "أَغْلَقَ البَوَّابُ البَابَ.",
+    "targetWord": "البَوَّابُ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مفعول به منصوب بالفتحة",
+      "مبتدأ مرفوع بالضمة"
+    ],
+    "correctAnswer": "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الفاعل",
+    "explanation": "البواب من قام بفعل الإغلاق.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e63",
+    "sentence": "سَاعَدْتُ أُمِّي فِي البَيْتِ.",
+    "targetWord": "البَيْتِ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "اسم مجرور وعلامة جره الكسرة الظاهرة",
+      "ظرف مكان منصوب بالفتحة",
+      "مضاف إليه مجرور"
+    ],
+    "correctAnswer": "اسم مجرور وعلامة جره الكسرة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الاسم المجرور",
+    "explanation": "سبق بحرف الجر (في).",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e64",
+    "sentence": "الكُرْسِيُّ مَكْسُورٌ.",
+    "targetWord": "الكُرْسِيُّ",
+    "difficulty": "easy",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [
+      "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مبتدأ مرفوع بالضمة",
+      "مبتدأ مرفوع",
+      "مبتدأ"
+    ],
+    "ruleTitle": "المبتدأ",
+    "explanation": "اسم بدأت به الجملة الاسمية.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e65",
+    "sentence": "قَدَّمَ الطَّالِبُ بَحْثاً.",
+    "targetWord": "بَحْثاً",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+      "تمييز منصوب بالفتحة",
+      "حال منصوبة بالفتحة"
+    ],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المفعول به",
+    "explanation": "البحث هو ما قُدِّم، فهو مفعول به منصوب.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e66",
+    "sentence": "تَنَبَّهْ لِلدَّرْسِ.",
+    "targetWord": "تَنَبَّهْ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فعل أمر مبني على السكون",
+      "فعل مضارع مجزوم بالسكون",
+      "فعل ماضٍ مبني على الفتح"
+    ],
+    "correctAnswer": "فعل أمر مبني على السكون",
+    "acceptedAnswers": [],
+    "ruleTitle": "فعل الأمر",
+    "explanation": "طلب الانتباه في المستقبل.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e67",
+    "sentence": "بَرَدَ الطَّقْسُ.",
+    "targetWord": "بَرَدَ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فعل ماضٍ مبني على الفتح",
+      "فعل مضارع مرفوع بالضمة",
+      "اسم فاعل"
+    ],
+    "correctAnswer": "فعل ماضٍ مبني على الفتح",
+    "acceptedAnswers": [],
+    "ruleTitle": "الفعل الماضي",
+    "explanation": "حدث وقع وانتهى في الزمن الماضي.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e68",
+    "sentence": "سَمِعْتُ الخَبَرَ.",
+    "targetWord": "الخَبَرَ",
+    "difficulty": "easy",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [
+      "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+      "مفعول به منصوب بالفتحة",
+      "مفعول به منصوب",
+      "مفعول به"
+    ],
+    "ruleTitle": "المفعول به",
+    "explanation": "الخبر وقع عليه فعل السماع.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e69",
+    "sentence": "الذَّهَبُ ثَمِينٌ.",
+    "targetWord": "ثَمِينٌ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مبتدأ مرفوع بالضمة",
+      "نعت مرفوع بالضمة"
+    ],
+    "correctAnswer": "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الخبر",
+    "explanation": "أتمت كلمة (ثمين) المعنى مع المبتدأ.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e70",
+    "sentence": "يَذْهَبُ الطَّالِبُ عَنِ المَكْتَبِ.",
+    "targetWord": "عَنِ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "حرف جر مبني على السكون لا محل له من الإعراب",
+      "حرف عطف مبني",
+      "ظرف مكان منصوب"
+    ],
+    "correctAnswer": "حرف جر مبني على السكون لا محل له من الإعراب",
+    "acceptedAnswers": [],
+    "ruleTitle": "حروف الجر",
+    "explanation": "(عن) حرف جر مبني على السكون، وحُرك بالكسر لالتقاء الساكنين.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e71",
+    "sentence": "غَنَّى الطَّيْرُ.",
+    "targetWord": "الطَّيْرُ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مفعول به منصوب بالفتحة",
+      "خبر مرفوع بالضمة"
+    ],
+    "correctAnswer": "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الفاعل",
+    "explanation": "الطير من قام بفعل الغناء.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e72",
+    "sentence": "الحَقُّ وَاضِحٌ.",
+    "targetWord": "الحَقُّ",
+    "difficulty": "easy",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [
+      "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مبتدأ مرفوع بالضمة",
+      "مبتدأ مرفوع",
+      "مبتدأ"
+    ],
+    "ruleTitle": "المبتدأ",
+    "explanation": "اسم بدأت به الجملة الاسمية.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e73",
+    "sentence": "فَهَمَ الأَخُ السُّؤَالَ.",
+    "targetWord": "السُّؤَالَ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+      "فاعل مرفوع بالضمة",
+      "خبر مرفوع بالضمة"
+    ],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المفعول به",
+    "explanation": "وقع فعل الفهم على السؤال.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e74",
+    "sentence": "تَفُوحُ الوَرْدَةُ عِطْراً.",
+    "targetWord": "تَفُوحُ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فعل ماضٍ مبني على الفتح",
+      "فعل أمر مبني على السكون"
+    ],
+    "correctAnswer": "فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الفعل المضارع",
+    "explanation": "فعل مضارع مرفوع بالضمة الظاهرة.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e75",
+    "sentence": "نَظَرْتُ إِلَى النُّجُومِ.",
+    "targetWord": "النُّجُومِ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "اسم مجرور وعلامة جره الكسرة الظاهرة",
+      "مفعول به منصوب بالكسرة",
+      "مضاف إليه مجرور بالكسرة"
+    ],
+    "correctAnswer": "اسم مجرور وعلامة جره الكسرة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الاسم المجرور",
+    "explanation": "سبق بحرف الجر (إلى).",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e76",
+    "sentence": "العَمَلُ عِبَادَةٌ.",
+    "targetWord": "عِبَادَةٌ",
+    "difficulty": "easy",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [
+      "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+      "خبر مرفوع بالضمة",
+      "خبر مرفوع",
+      "خبر"
+    ],
+    "ruleTitle": "الخبر",
+    "explanation": "كلمة (عبادة) تخبر عن العمل.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e77",
+    "sentence": "بَنَى العَامِلُ الجِدَارَ.",
+    "targetWord": "الجِدَارَ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+      "فاعل مرفوع بالضمة",
+      "مبتدأ مرفوع بالضمة"
+    ],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المفعول به",
+    "explanation": "الجدار وقع عليه فعل البناء.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e78",
+    "sentence": "اِعْمَلْ بِإِخْلَاصٍ.",
+    "targetWord": "إِخْلَاصٍ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "اسم مجرور بالباء وعلامة جره الكسرة الظاهرة",
+      "مفعول به منصوب بالفتحة",
+      "حال منصوبة بالكسرة"
+    ],
+    "correctAnswer": "اسم مجرور بالباء وعلامة جره الكسرة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الاسم المجرور",
+    "explanation": "دخل حرف الجر الباء على (إخلاص).",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e79",
+    "sentence": "قَامَ المُحَاضِرُ.",
+    "targetWord": "قَامَ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "فعل ماضٍ مبني على الفتح",
+      "فعل مضارع مرفوع بالضمة",
+      "فعل أمر مبني على السكون"
+    ],
+    "correctAnswer": "فعل ماضٍ مبني على الفتح",
+    "acceptedAnswers": [],
+    "ruleTitle": "الفعل الماضي",
+    "explanation": "فعل ماضٍ مبني على الفتح الظاهر.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_e80",
+    "sentence": "الشَّارِعُ وَاسِعٌ.",
+    "targetWord": "وَاسِعٌ",
+    "difficulty": "easy",
+    "type": "multipleChoice",
+    "options": [
+      "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مبتدأ مرفوع بالضمة",
+      "نعت مرفوع بالضمة"
+    ],
+    "correctAnswer": "خبر مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الخبر",
+    "explanation": "خبر مرفوع وعلامة رفعه الضمة الظاهرة.",
+    "alternativeNote": null,
+    "xpReward": 10
+  },
+  {
+    "id": "irab_m41",
+    "sentence": "أَمْسَى القَمَرُ سَاطِعاً.",
+    "targetWord": "سَاطِعاً",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "خبر أمسى منصوب وعلامة نصبه الفتحة الظاهرة",
+      "حال منصوبة بالفتحة",
+      "اسم أمسى مرفوع بالضمة"
+    ],
+    "correctAnswer": "خبر أمسى منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "كان وأخواتها",
+    "explanation": "(أمسى) فعل ناسخ ينصب الخبر.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m42",
+    "sentence": "بَاتَ المَرِيضُ نَائِماً.",
+    "targetWord": "نَائِماً",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "خبر بات منصوب وعلامة نصبه الفتحة الظاهرة",
+      "اسم بات مرفوع بالضمة",
+      "مفعول به منصوب بالفتحة"
+    ],
+    "correctAnswer": "خبر بات منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "كان وأخواتها",
+    "explanation": "(بات) من أخوات كان وتنصب خبرها.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m43",
+    "sentence": "لَيْسَ الكَسَلُ مُفِيداً.",
+    "targetWord": "الكَسَلُ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "اسم ليس مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مبتدأ مرفوع بالضمة",
+      "خبر ليس منصوب بالفتحة"
+    ],
+    "correctAnswer": "اسم ليس مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "كان وأخواتها",
+    "explanation": "(ليس) فعل ماضٍ ناسخ جامد يرفع الاسم.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m44",
+    "sentence": "أَضْحَى الطَّقْسُ حَارّاً.",
+    "targetWord": "الطَّقْسُ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "اسم أضحى مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فاعل مرفوع بالضمة",
+      "خبر أضحى منصوب بالفتحة"
+    ],
+    "correctAnswer": "اسم أضحى مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "كان وأخواتها",
+    "explanation": "(أضحى) يرفع الاسم وينصب الخبر.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m45",
+    "sentence": "إِنَّ العِلْمَ نَافِعٌ.",
+    "targetWord": "العِلْمَ",
+    "difficulty": "medium",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "اسم إنّ منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [
+      "اسم إنّ منصوب وعلامة نصبه الفتحة الظاهرة",
+      "اسم ان منصوب بالفتحة",
+      "اسم إن منصوب",
+      "اسم ان"
+    ],
+    "ruleTitle": "إنّ وأخواتها",
+    "explanation": "(إنّ) حرف ناسخ ينصب المبتدأ.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m46",
+    "sentence": "عَلِمْتُ أَنَّ النَّجَاحَ سَهْلٌ.",
+    "targetWord": "النَّجَاحَ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "اسم أنّ منصوب وعلامة نصبه الفتحة الظاهرة",
+      "مفعول به منصوب بالفتحة",
+      "خبر أنّ مرفوع بالضمة"
+    ],
+    "correctAnswer": "اسم أنّ منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "إنّ وأخواتها",
+    "explanation": "(أنّ) بفتح الهمزة من أخوات إنّ وتنصب اسمها.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m47",
+    "sentence": "الشَّمْسُ بَعِيدَةٌ لَكِنَّ ضَوْءَهَا قَرِيبٌ.",
+    "targetWord": "قَرِيبٌ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "خبر لكنّ مرفوع وعلامة رفعه الضمة الظاهرة",
+      "اسم لكنّ منصوب بالفتحة",
+      "نعت مرفوع بالضمة"
+    ],
+    "correctAnswer": "خبر لكنّ مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "إنّ وأخواتها",
+    "explanation": "(لكنّ) حرف استدراك ناسخ يرفع الخبر.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m48",
+    "sentence": "نَجَحَتِ التِّلْمِيذَتَانِ.",
+    "targetWord": "التِّلْمِيذَتَانِ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "فاعل مرفوع وعلامة رفعه الألف لأنه مثنى",
+      "فاعل مرفوع بالضمة",
+      "خبر مرفوع بالألف"
+    ],
+    "correctAnswer": "فاعل مرفوع وعلامة رفعه الألف لأنه مثنى",
+    "acceptedAnswers": [],
+    "ruleTitle": "إعراب المثنى",
+    "explanation": "المثنى المؤنث يُرفع بالألف أيضاً.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m49",
+    "sentence": "سَأَلْتُ الطَّالِبَيْنِ عَنِ الدَّرْسِ.",
+    "targetWord": "الطَّالِبَيْنِ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "مفعول به منصوب وعلامة نصبه الياء لأنه مثنى",
+      "مفعول به منصوب بالفتحة",
+      "اسم مجرور بالياء"
+    ],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الياء لأنه مثنى",
+    "acceptedAnswers": [],
+    "ruleTitle": "إعراب المثنى",
+    "explanation": "وقع السؤال عليهما والمثنى يُنصب بالياء.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m50",
+    "sentence": "المُهَنْدِسُونَ بَارِعُونَ.",
+    "targetWord": "المُهَنْدِسُونَ",
+    "difficulty": "medium",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "مبتدأ مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم",
+    "acceptedAnswers": [
+      "مبتدأ مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم",
+      "مبتدأ مرفوع بالواو",
+      "مبتدأ مرفوع وعلامة رفعه الواو"
+    ],
+    "ruleTitle": "جمع المذكر السالم",
+    "explanation": "المبتدأ جمع مذكر سالم يُرفع بالواو.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m51",
+    "sentence": "مَرَرْتُ بِالفَلَّاحِينَ.",
+    "targetWord": "الفَلَّاحِينَ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "اسم مجرور بالباء وعلامة جره الياء لأنه جمع مذكر سالم",
+      "اسم مجرور بالكسرة",
+      "مفعول به منصوب بالياء"
+    ],
+    "correctAnswer": "اسم مجرور بالباء وعلامة جره الياء لأنه جمع مذكر سالم",
+    "acceptedAnswers": [],
+    "ruleTitle": "جمع المذكر السالم",
+    "explanation": "يُجر جمع المذكر السالم بالياء.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m52",
+    "sentence": "رَأَيْتُ الطَّالِبَاتِ فِي السَّاحَةِ.",
+    "targetWord": "الطَّالِبَاتِ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "مفعول به منصوب وعلامة نصبه الكسرة لأنه جمع مؤنث سالم",
+      "مفعول به منصوب بالفتحة",
+      "اسم مجرور بالكسرة"
+    ],
+    "correctAnswer": "مفعول به منصوب وعلامة نصبه الكسرة لأنه جمع مؤنث سالم",
+    "acceptedAnswers": [],
+    "ruleTitle": "جمع المؤنث السالم",
+    "explanation": "جمع المؤنث السالم يُنصب بالكسرة نيابة عن الفتحة.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m53",
+    "sentence": "حَضَرَتِ المُعَلِّمَاتُ.",
+    "targetWord": "المُعَلِّمَاتُ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فاعل مرفوع بالألف",
+      "مفعول به منصوب بالكسرة"
+    ],
+    "correctAnswer": "فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "جمع المؤنث السالم",
+    "explanation": "يُرفع جمع المؤنث السالم بالضمة الظاهرة.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m54",
+    "sentence": "بَابُ المَسْجِدِ مَفْتُوحٌ.",
+    "targetWord": "المَسْجِدِ",
+    "difficulty": "medium",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "مضاف إليه مجرور وعلامة جره الكسرة الظاهرة",
+    "acceptedAnswers": [
+      "مضاف إليه مجرور وعلامة جره الكسرة الظاهرة",
+      "مضاف إليه مجرور بالكسرة",
+      "مضاف إليه مجرور",
+      "مضاف إليه"
+    ],
+    "ruleTitle": "المضاف إليه",
+    "explanation": "أُضيف (باب) إلى (المسجد) لتحديد المقصود.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m55",
+    "sentence": "نُورُ الشَّمْسِ سَاطِعٌ.",
+    "targetWord": "الشَّمْسِ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "مضاف إليه مجرور وعلامة جره الكسرة الظاهرة",
+      "خبر مرفوع بالضمة",
+      "نعت مجرور بالكسرة"
+    ],
+    "correctAnswer": "مضاف إليه مجرور وعلامة جره الكسرة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المضاف إليه",
+    "explanation": "أُضيف (نور) النكرة إلى (الشمس) المعرفة.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m56",
+    "sentence": "قَرَأْتُ قِصَّةً مُفِيدَةً.",
+    "targetWord": "مُفِيدَةً",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "نعت منصوب وعلامة نصبه الفتحة الظاهرة",
+      "حال منصوبة بالفتحة",
+      "مفعول به ثانٍ منصوب بالفتحة"
+    ],
+    "correctAnswer": "نعت منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "النعت",
+    "explanation": "وصفت (مفيدة) النكرةَ المنصوبة (قصةً) وطابقتها.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m57",
+    "sentence": "مَشَيْتُ فِي طَرِيقٍ طَوِيلٍ.",
+    "targetWord": "طَوِيلٍ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "نعت مجرور وعلامة جره الكسرة الظاهرة",
+      "مضاف إليه مجرور بالكسرة",
+      "اسم مجرور بحرف جر"
+    ],
+    "correctAnswer": "نعت مجرور وعلامة جره الكسرة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "النعت",
+    "explanation": "طابقت كلمة (طويل) المنعوت (طريق) في الجر والتنكير.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m58",
+    "sentence": "لَنْ يَنْجَحَ الكَسْلَانُ.",
+    "targetWord": "يَنْجَحَ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع منصوب بلن وعلامة نصبه الفتحة الظاهرة",
+      "فعل مضارع مرفوع بالضمة",
+      "فعل مضارع مجزوم بالسكون"
+    ],
+    "correctAnswer": "فعل مضارع منصوب بلن وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "نصب المضارع",
+    "explanation": "(لن) حرف نفي ونصب يدخل على المضارع.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m59",
+    "sentence": "يَجِبُ أَنْ تَصْدُقَ.",
+    "targetWord": "تَصْدُقَ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع منصوب بأن وعلامة نصبه الفتحة الظاهرة",
+      "فعل مضارع مرفوع بالضمة",
+      "فعل أمر مبني على الفتح"
+    ],
+    "correctAnswer": "فعل مضارع منصوب بأن وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "نصب المضارع",
+    "explanation": "(أن) حرف نصب ومصدرية.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m60",
+    "sentence": "لَمْ يَحْضُرْ عَلِيٌّ.",
+    "targetWord": "يَحْضُرْ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع مجزوم بلم وعلامة جزمه السكون",
+      "فعل مضارع مرفوع بالضمة",
+      "فعل مضارع منصوب بالفتحة"
+    ],
+    "correctAnswer": "فعل مضارع مجزوم بلم وعلامة جزمه السكون",
+    "acceptedAnswers": [],
+    "ruleTitle": "جزم المضارع",
+    "explanation": "(لم) أداة جزم تجزم الصحيح الآخر بالسكون.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m61",
+    "sentence": "لَا تَكْذِبْ أَبَداً.",
+    "targetWord": "تَكْذِبْ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "فعل مضارع مجزوم بلا الناهية وعلامة جزمه السكون",
+      "فعل أمر مبني على السكون",
+      "فعل مضارع مرفوع بالضمة"
+    ],
+    "correctAnswer": "فعل مضارع مجزوم بلا الناهية وعلامة جزمه السكون",
+    "acceptedAnswers": [],
+    "ruleTitle": "جزم المضارع",
+    "explanation": "(لا) الناهية تفيد النهي وتجزم المضارع.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m62",
+    "sentence": "أَقْبَلَ الضَّيْفُ ضَاحِكاً.",
+    "targetWord": "ضَاحِكاً",
+    "difficulty": "medium",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "حال منصوبة وعلامة نصبها الفتحة الظاهرة",
+    "acceptedAnswers": [
+      "حال منصوبة وعلامة نصبها الفتحة الظاهرة",
+      "حال منصوب وعلامة نصبه الفتحة",
+      "حال منصوبة بالفتحة",
+      "حال منصوبة",
+      "حال منصوب",
+      "حال"
+    ],
+    "ruleTitle": "الحال المفردة",
+    "explanation": "تبيّن هيئة الضيف عند إقباله.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m63",
+    "sentence": "خَرَجَ الأَبُ مُسْرِعاً.",
+    "targetWord": "مُسْرِعاً",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "حال منصوبة وعلامة نصبها الفتحة الظاهرة",
+      "مفعول مطلق منصوب بالفتحة",
+      "خبر كان منصوب بالفتحة"
+    ],
+    "correctAnswer": "حال منصوبة وعلامة نصبها الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الحال المفردة",
+    "explanation": "تصلح جواباً لسؤال: كيف خرج الأب؟",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m64",
+    "sentence": "فُتِحَ البَابُ.",
+    "targetWord": "البَابُ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "نائب فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فاعل مرفوع بالضمة",
+      "مبتدأ مرفوع بالضمة"
+    ],
+    "correctAnswer": "نائب فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "نائب الفاعل",
+    "explanation": "الفعل (فُتِحَ) مبني للمجهول.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m65",
+    "sentence": "سُمِعَ صَوْتُ الأَذَانِ.",
+    "targetWord": "صَوْتُ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "نائب فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+      "مفعول به منصوب بالفتحة",
+      "فاعل مرفوع بالضمة"
+    ],
+    "correctAnswer": "نائب فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "نائب الفاعل",
+    "explanation": "جاء بعد الفعل المبني للمجهول (سُمِعَ).",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m66",
+    "sentence": "وَقَفَ الجُنْدِيُّ أَمَامَ القَائِدِ.",
+    "targetWord": "أَمَامَ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "ظرف مكان منصوب وعلامة نصبه الفتحة الظاهرة",
+      "ظرف زمان منصوب بالفتحة",
+      "مفعول به منصوب بالفتحة"
+    ],
+    "correctAnswer": "ظرف مكان منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "ظرف المكان",
+    "explanation": "يدل (أمام) على مكان الوقوف.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m67",
+    "sentence": "سَافَرَ أَخِي مَسَاءً.",
+    "targetWord": "مَسَاءً",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "ظرف زمان منصوب وعلامة نصبه الفتحة الظاهرة",
+      "ظرف مكان منصوب بالفتحة",
+      "حال منصوبة بالفتحة"
+    ],
+    "correctAnswer": "ظرف زمان منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "ظرف الزمان",
+    "explanation": "يدل (مساءً) على زمن السفر.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m68",
+    "sentence": "أَكَلَ الطِّفْلُ تُفَّاحَةً وَبُرْتُقَالَةً.",
+    "targetWord": "بُرْتُقَالَةً",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "اسم معطوف منصوب وعلامة نصبه الفتحة الظاهرة",
+      "مفعول به ثانٍ منصوب بالفتحة",
+      "نعت منصوب بالفتحة"
+    ],
+    "correctAnswer": "اسم معطوف منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "العطف",
+    "explanation": "تبع المعطوف عليه (تفاحةً) في النصب.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m69",
+    "sentence": "شَرِبْتُ القَهْوَةَ أَوِ الشَّايَ.",
+    "targetWord": "الشَّايَ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "اسم معطوف منصوب وعلامة نصبه الفتحة الظاهرة",
+      "مفعول به منصوب فقط",
+      "بدل منصوب بالفتحة"
+    ],
+    "correctAnswer": "اسم معطوف منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "العطف",
+    "explanation": "(أو) حرف عطف يفيد التخيير.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m70",
+    "sentence": "نَامَ الطِّفْلُ نَوْماً عَمِيقاً.",
+    "targetWord": "نَوْماً",
+    "difficulty": "medium",
+    "type": "freeText",
+    "options": [],
+    "correctAnswer": "مفعول مطلق منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [
+      "مفعول مطلق منصوب وعلامة نصبه الفتحة الظاهرة",
+      "مفعول مطلق منصوب بالفتحة",
+      "مفعول مطلق منصوب",
+      "مفعول مطلق"
+    ],
+    "ruleTitle": "المفعول المطلق",
+    "explanation": "مصدر منصوب مشتق من لفظ الفعل (نام).",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m71",
+    "sentence": "فَهِمْتُ الدَّرْسَ فَهْماً.",
+    "targetWord": "فَهْماً",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "مفعول مطلق منصوب وعلامة نصبه الفتحة الظاهرة",
+      "مفعول لأجله منصوب بالفتحة",
+      "تمييز منصوب بالفتحة"
+    ],
+    "correctAnswer": "مفعول مطلق منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المفعول المطلق",
+    "explanation": "يؤكد وقوع الفعل (فهم).",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m72",
+    "sentence": "أَقْبَلَ الطُّلَّابُ فَالْمُعَلِّمُ.",
+    "targetWord": "المُعَلِّمُ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "اسم معطوف مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فاعل مرفوع بالضمة",
+      "خبر مرفوع بالضمة"
+    ],
+    "correctAnswer": "اسم معطوف مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "العطف بالفاء",
+    "explanation": "الفاء حرف عطف يفيد الترتيب والتعقيب.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m73",
+    "sentence": "يُكَافَأُ المُجْتَهِدُ.",
+    "targetWord": "المُجْتَهِدُ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "نائب فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+      "فاعل مرفوع بالضمة",
+      "مفعول به منصوب بالفتحة"
+    ],
+    "correctAnswer": "نائب فاعل مرفوع وعلامة رفعه الضمة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "نائب الفاعل",
+    "explanation": "(يُكَافَأُ) مضارع مبني للمجهول (ضم الأول وفتح ما قبل الآخر).",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m74",
+    "sentence": "تَفَكَّرْتُ قَبْلَ الإِجَابَةِ.",
+    "targetWord": "قَبْلَ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "ظرف زمان منصوب وعلامة نصبه الفتحة الظاهرة",
+      "حرف جر مبني على الفتح",
+      "مفعول به منصوب بالفتحة"
+    ],
+    "correctAnswer": "ظرف زمان منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "ظرف الزمان",
+    "explanation": "يدل (قبل) على زمان التفكر.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m75",
+    "sentence": "نَحْتَرِمُ العُلَمَاءَ العَامِلِينَ.",
+    "targetWord": "العَامِلِينَ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "نعت منصوب وعلامة نصبه الياء لأنه جمع مذكر سالم",
+      "مفعول به منصوب بالياء",
+      "حال منصوبة بالياء"
+    ],
+    "correctAnswer": "نعت منصوب وعلامة نصبه الياء لأنه جمع مذكر سالم",
+    "acceptedAnswers": [],
+    "ruleTitle": "النعت",
+    "explanation": "وصف (العلماء) وطابقه في التعريف والنصب والجمع.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m76",
+    "sentence": "لِكُلِّ مُجْتَهِدٍ نَصِيبٌ.",
+    "targetWord": "مُجْتَهِدٍ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "مضاف إليه مجرور وعلامة جره الكسرة الظاهرة",
+      "اسم مجرور باللام",
+      "نعت مجرور بالكسرة"
+    ],
+    "correctAnswer": "مضاف إليه مجرور وعلامة جره الكسرة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "ما بعد كل وبعض",
+    "explanation": "الاسم بعد (كل) يُعرب غالباً مضافاً إليه مجروراً.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m77",
+    "sentence": "بَعْضُ الظَّنِّ إِثْمٌ.",
+    "targetWord": "الظَّنِّ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "مضاف إليه مجرور وعلامة جره الكسرة الظاهرة",
+      "مبتدأ مرفوع بالضمة",
+      "خبر مرفوع بالضمة"
+    ],
+    "correctAnswer": "مضاف إليه مجرور وعلامة جره الكسرة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المضاف إليه",
+    "explanation": "ما يأتي بعد (بعض) يُعرب مضافاً إليه مجروراً.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m78",
+    "sentence": "كُلُّ نَفْسٍ ذَائِقَةُ المَوْتِ.",
+    "targetWord": "نَفْسٍ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "مضاف إليه مجرور وعلامة جره الكسرة الظاهرة",
+      "نعت مجرور بالكسرة",
+      "اسم مجرور بحرف جر"
+    ],
+    "correctAnswer": "مضاف إليه مجرور وعلامة جره الكسرة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "المضاف إليه",
+    "explanation": "أُضيف (كل) إلى (نفس).",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m79",
+    "sentence": "قِفْ خَلْفَ الخَطِّ.",
+    "targetWord": "خَلْفَ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "ظرف مكان منصوب وعلامة نصبه الفتحة الظاهرة",
+      "حرف جر مبني",
+      "حال منصوبة بالفتحة"
+    ],
+    "correctAnswer": "ظرف مكان منصوب وعلامة نصبه الفتحة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "ظرف المكان",
+    "explanation": "يدل (خلف) على مكان الوقوف.",
+    "alternativeNote": null,
+    "xpReward": 20
+  },
+  {
+    "id": "irab_m80",
+    "sentence": "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ.",
+    "targetWord": "النِّيَّاتِ",
+    "difficulty": "medium",
+    "type": "multipleChoice",
+    "options": [
+      "اسم مجرور بالباء وعلامة جره الكسرة الظاهرة",
+      "مفعول به منصوب بالكسرة",
+      "مضاف إليه مجرور بالكسرة"
+    ],
+    "correctAnswer": "اسم مجرور بالباء وعلامة جره الكسرة الظاهرة",
+    "acceptedAnswers": [],
+    "ruleTitle": "الاسم المجرور",
+    "explanation": "دخل حرف الجر الباء على جمع المؤنث السالم.",
+    "alternativeNote": null,
+    "xpReward": 20
+  }
+]
