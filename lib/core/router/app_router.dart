@@ -1,3 +1,4 @@
+import '../../features/daily/presentation/daily_challenge_screen.dart';
 import '../../features/irab/presentation/irab_hub_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
@@ -25,7 +26,7 @@ final GoRouter appRouter = GoRouter(
       path: '/lessons/:id',
       builder: (c, s) => LessonDetailScreen(lessonId: s.pathParameters['id']!),
     ),
-    GoRoute(path: '/daily-challenge', builder: (c, s) => const PlaceholderScreen(title: 'التحدي اليومي', subtitle: 'أسئلة يومية قصيرة لرفع XP.', icon: Icons.track_changes_rounded)),
+    GoRoute(path: '/daily-challenge', builder: (c, s) => const DailyChallengeScreen()),
     GoRoute(path: '/placement-test', builder: (c, s) => const PlaceholderScreen(title: 'اختبر مستواك', subtitle: 'اختبار سريع لتحديد مسارك.', icon: Icons.quiz_rounded)),
   ],
 );
