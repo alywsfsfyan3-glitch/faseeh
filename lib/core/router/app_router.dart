@@ -1,3 +1,4 @@
+import '../../features/irab/presentation/irab_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import '../../features/home/presentation/home_screen.dart';
@@ -15,7 +16,7 @@ final GoRouter appRouter = GoRouter(
       branches: [
         StatefulShellBranch(routes: [GoRoute(path: '/home', builder: (c, s) => const HomeScreen())]),
         StatefulShellBranch(routes: [GoRoute(path: '/lessons', builder: (c, s) => const LessonsScreen())]),
-        StatefulShellBranch(routes: [GoRoute(path: '/irab', builder: (c, s) => const PlaceholderScreen(title: 'الإعراب التفاعلي', subtitle: 'تمارين إعراب متدرجة مع شرح القاعدة.', icon: Icons.spellcheck_rounded))]),
+        StatefulShellBranch(routes: [GoRoute(path: '/irab', builder: (c, s) => const IrabScreen())]),
         StatefulShellBranch(routes: [GoRoute(path: '/ai-tutor', builder: (c, s) => const PlaceholderScreen(title: 'المساعد الذكي', subtitle: 'مدعوم بـ Gemini API عبر خادم آمن.', icon: Icons.auto_awesome_rounded))]),
         StatefulShellBranch(routes: [GoRoute(path: '/profile', builder: (c, s) => const ProfileScreen())]),
       ],
