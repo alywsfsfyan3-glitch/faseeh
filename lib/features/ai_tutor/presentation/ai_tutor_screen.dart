@@ -141,7 +141,7 @@ class _AiTutorScreenState extends State<AiTutorScreen> {
           child: Row(children: [
             Expanded(child: TextField(controller: _ctrl, decoration: const InputDecoration(hintText: 'اسأل عن قاعدة أو كلمة...', border: OutlineInputBorder()), onSubmitted: (_) => _send())),
             const SizedBox(width: 8),
-            IconButton(icon: const Icon(Icons.send_rounded, color: AppColors.primary), onPressed: _send),
+            IconButton(icon: const Icon(Icons.send_rounded, color: AppColors.primary), onPressed: () => _send()),
           ]),
         ),
       ]),
