@@ -14,8 +14,8 @@ class AiTutorScreen extends StatefulWidget {
 class _AiTutorScreenState extends State<AiTutorScreen> {
   final _ctrl = TextEditingController();
   final _scroll = ScrollController();
-  final List> _msgs = [];
-  List> _topics = [];
+  final List<Map<String, String>> _msgs = [];
+  List<Map<String, dynamic>> _topics = [];
   List<IrabQuestion> _bank = [];
   static const _chips = ['الفاعل', 'المبتدأ والخبر', 'المفعول به', 'كان وأخواتها', 'إنّ وأخواتها', 'الفعل المضارع', 'المضاف إليه'];
   @override
@@ -27,12 +27,12 @@ class _AiTutorScreenState extends State<AiTutorScreen> {
 
   Future<void> _load() async {
     final bank = await IrabRepository.loadBank();
-    List> topics = [];
+    List<Map<String, dynamic>> topics = [];
     try {
       final raw = await rootBundle.loadString('assets/data/irab_guide_bank.json');
       final decoded = jsonDecode(raw);
       final list = decoded is List ? decoded : (decoded['topics'] ?? []);
-      topics = List>.from((list as List).map((e) => Map<String, dynamic>.from(e as Map)));
+      topics = List<Map<String, dynamic>>.from((list as List).map((e) => Map<String, dynamic>.from(e as Map)));
     } catch (_) {}
     if (!mounted) return;
     setState(() { _bank = bank; _topics = topics; });
