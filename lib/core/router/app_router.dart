@@ -1,3 +1,4 @@
+import '../../features/ai_tutor/presentation/ai_tutor_screen.dart';
 import '../../features/placement/presentation/placement_test_screen.dart';
 import '../../features/daily/presentation/daily_challenge_screen.dart';
 import '../../features/irab/presentation/irab_hub_screen.dart';
@@ -19,7 +20,7 @@ final GoRouter appRouter = GoRouter(
         StatefulShellBranch(routes: [GoRoute(path: '/home', builder: (c, s) => const HomeScreen())]),
         StatefulShellBranch(routes: [GoRoute(path: '/lessons', builder: (c, s) => const LessonsHubScreen())]),
         StatefulShellBranch(routes: [GoRoute(path: '/irab', builder: (c, s) => const IrabHubScreen())]),
-        StatefulShellBranch(routes: [GoRoute(path: '/ai-tutor', builder: (c, s) => const PlaceholderScreen(title: 'المساعد الذكي', subtitle: 'مدعوم بـ Gemini API عبر خادم آمن.', icon: Icons.auto_awesome_rounded))]),
+        StatefulShellBranch(routes: [GoRoute(path: '/ai-tutor', builder: (c, s) => const AiTutorScreen())]),
         StatefulShellBranch(routes: [GoRoute(path: '/profile', builder: (c, s) => const ProfileScreen())]),
       ],
     ),
