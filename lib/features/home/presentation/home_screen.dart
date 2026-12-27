@@ -66,7 +66,7 @@ class HomeScreen extends ConsumerWidget {
                         ),
                       ),
                       const Text(
-                        '35%',
+                        '${(progress.progressPercent * 100).round()}%',
                         style: TextStyle(color: AppColors.accent, fontSize: 18, fontWeight: FontWeight.bold),
                       ),
                     ],
