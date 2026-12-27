@@ -13,7 +13,7 @@ class HomeScreen extends ConsumerWidget {
     final progress = ref.watch(progressProvider);
     return Scaffold(
       appBar: AppBar(
-        title: const Text('فصيح'),
+        title: Text('فصيح'),
         actions: [
           IconButton(
             tooltip: 'اختبر مستواك',
@@ -27,12 +27,12 @@ class HomeScreen extends ConsumerWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const Text(
+            Text(
               'مرحباً بك يا طالب العلم',
               style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold, color: AppColors.primary),
             ),
             const SizedBox(height: 4),
-            const Text(
+            Text(
               'واصل رحلتك اليوم لتتقن النحو والإعراب خطوة بخطوة.',
               style: TextStyle(fontSize: 14, color: AppColors.textSecondary),
             ),
@@ -60,19 +60,19 @@ class HomeScreen extends ConsumerWidget {
                           color: AppColors.accent.withValues(alpha: 0.2),
                           borderRadius: BorderRadius.circular(20),
                         ),
-                        child: const Text(
+                        child: Text(
                           'المستوى الأول: الأساسيات',
                           style: TextStyle(color: Colors.white, fontSize: 12, fontWeight: FontWeight.w600),
                         ),
                       ),
-                      const Text(
+                      Text(
                         '${(progress.progressPercent * 100).round()}%',
                         style: TextStyle(color: AppColors.accent, fontSize: 18, fontWeight: FontWeight.bold),
                       ),
                     ],
                   ),
                   const SizedBox(height: 14),
-                  const Text(
+                  Text(
                     'أقسام الكلام: الاسم والفعل والحرف',
                     style: TextStyle(color: Colors.white, fontSize: 18, fontWeight: FontWeight.bold),
                   ),
@@ -94,7 +94,7 @@ class HomeScreen extends ConsumerWidget {
                     ),
                     onPressed: () => context.go('/lessons'),
                     icon: const Icon(Icons.play_arrow_rounded),
-                    label: const Text('متابعة آخر درس'),
+                    label: Text('متابعة آخر درس'),
                   ),
                 ],
               ),
@@ -140,7 +140,7 @@ class HomeScreen extends ConsumerWidget {
               ),
             ),
             const SizedBox(height: 20),
-            const Text('الأقسام الرئيسية', style: TextStyle(fontSize: 17, fontWeight: FontWeight.bold, color: AppColors.primary)),
+            Text('الأقسام الرئيسية', style: TextStyle(fontSize: 17, fontWeight: FontWeight.bold, color: AppColors.primary)),
             const SizedBox(height: 12),
             GridView.count(
               crossAxisCount: 2,
