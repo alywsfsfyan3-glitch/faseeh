@@ -2,14 +2,12 @@ import '../../features/ai_tutor/presentation/ai_tutor_screen.dart';
 import '../../features/placement/presentation/placement_test_screen.dart';
 import '../../features/daily/presentation/daily_challenge_screen.dart';
 import '../../features/irab/presentation/irab_hub_screen.dart';
-import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import '../../features/home/presentation/home_screen.dart';
 import '../../features/lessons/presentation/lesson_detail_screen.dart';
 import '../../features/lessons/presentation/lessons_hub_screen.dart';
 import '../../features/profile/presentation/profile_screen.dart';
 import '../widgets/main_shell.dart';
-import '../widgets/placeholder_screen.dart';
 
 final GoRouter appRouter = GoRouter(
   initialLocation: '/home',
